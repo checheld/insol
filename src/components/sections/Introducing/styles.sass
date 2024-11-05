@@ -1,0 +1,60 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+.introducing
+  padding: 40px
+  background: $primary-bg-text
+  &__title
+    width: fit-content
+    margin: 0 auto 50px
+    text-transform: uppercase
+    div, span
+      @include font(--fjalla-font, 90, $secondary-accent, 400)
+    p
+      padding: 0 0 45px 121px
+      @include font(--fjalla-font, 90, $secondary-accent-10, 400)
+    hr
+      width: 70px
+      margin-left: 121px
+      border: 2px solid $secondary-accent
+  &__container
+    @include flex(center, 130, row, center)
+    &__image
+      position: relative
+      &__badge
+        position: absolute
+        top: 36px
+        right: -57.5px
+        width: 115px
+        height: 115px
+        text-align: center
+        border: 1px solid rgba(222, 219, 215, 0.21)
+        border-radius: 50%
+        background: rgba(189, 188, 188, 0.11)
+        backdrop-filter: blur(50px)
+        div
+          margin-top: 27px
+          margin-bottom: 13px
+          @include font(--karla-font, 50, $secondary-accent-10, 800, 26)
+        p
+          text-transform: uppercase
+          @include font(--karla-font, 10, $secondary-accent-10, 700, 12)
+    &__info
+      &__download
+        cursor: pointer
+        width: fit-content
+        @include flex(center, 13, row, flex-start)
+        margin-top: 30px
+        @extend %body-default
+        text-transform: capitalize
+        color: $secondary-accent-10
+      h2
+        margin-bottom: 30px
+        text-transform: capitalize
+        color: $secondary-accent-10
+      p
+        max-width: 570px
+        margin-bottom: 40px
+        @extend %body-default
+        color: $secondary-accent-30

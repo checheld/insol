@@ -1,0 +1,61 @@
+@use './mixin.sass' as *
+@use './extends.sass' as *
+@use './variables.sass' as *
+
+*::before, *::after 
+  box-sizing: border-box
+
+html,
+body 
+  min-height: 100vh
+
+body 
+  margin: 0
+  padding: 0
+
+#root 
+  display: flex
+  flex-direction: column
+  width: 100%
+  min-height: 100vh
+
+* 
+  box-sizing: border-box
+  padding: 0
+  margin: 0
+  word-wrap: break-word
+  font-family: 'Work Sans', sans-serif
+  font-size: 14px
+  text-decoration: none
+
+// *::-webkit-scrollbar 
+//   width: 3px
+
+// *::-webkit-scrollbar-track 
+//   background: $primary-white
+
+// *::-webkit-scrollbar-thumb 
+//   border-radius: 5px
+//   background-color: rgba(250, 250, 250, 0.5)
+//   border: 1px solid $primary-grey
+
+.App 
+  width: 100%
+  min-height: 100vh
+  background: $primary-white
+  position: relative
+
+h1
+  @include fontForTitles(--fjalla-font, 80, 400, 70)
+
+h2
+  @include fontForTitles(--karla-font, 36, 800, 40)
+
+h3
+  @include fontForTitles(--karla-font, 24, 800, 25)
+
+h4
+  @include fontForTitles(--karla-font, 20, 800, 25)
+
+h5
+  @include fontForTitles(--karla-font, 18, 800, 22)
