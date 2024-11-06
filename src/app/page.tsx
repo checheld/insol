@@ -1,4 +1,5 @@
-import Introducing from '@/components/sections/Introducing';
+import Introducing from '@/components/sections/main/Introducing';
+import Services from '@/components/sections/main/Services';
 // import './styles/styles.sass';
 
 export default function Home() {
@@ -6,7 +7,7 @@ export default function Home() {
   return (
     <main className='main'>
       <Introducing />
-      <section className='main__services'></section>
+      <Services />
       <section className='main__skills'></section>
       <section className='main__numbers'></section>
       <section className='main__feedback'></section>
