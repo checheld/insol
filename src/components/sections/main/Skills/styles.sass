@@ -1,0 +1,95 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+.skills
+  position: relative
+  &__list
+    height: 1097px
+    padding: 70px 135px
+    background: rgba(40, 37, 35, 1)
+    @include bg-image($bi: url('/images/circles.jpg'), $bs: auto)
+    &__container
+      position: relative
+      width: 700px
+      height: 719px
+      margin: 0 auto
+    &__skill
+      position: absolute
+      &.automation
+        top: 26%
+        left: 7%
+        max-width: 170px
+      &.income
+        top: 47%
+        left: 20%
+        div
+          max-width: 100px
+        p
+          max-width: 200px
+      &.sales
+        top: 30%
+        left: 50%
+        max-width: 170px
+      &.specialists
+        top: 13%
+        left: 83%
+        max-width: 170px
+      &.reduction
+        top: 52%
+        left: 68%
+        div
+          max-width: 110px
+      &.development
+        top: 85%
+        left: 58%
+        max-width: 170px
+      div
+        text-transform: uppercase
+        @extend %subtitle-2
+        color: $secondary-accent-10
+      p
+        @extend %body-smaller
+        color: $secondary-accent-30
+    h2
+      margin-bottom: 50px
+  &__technologies
+    padding: 180px 0 70px
+    @include flex(flex-start, 30, row, center)
+    background: $secondary-accent
+    &__description
+      max-width: 370px
+      h2
+        margin-bottom: 30px
+      p
+        @include font(--karla-font, 18, $secondary-accent-10, 400, 25)
+    &__icons
+      display: grid
+      grid-template-columns: repeat(4, 1fr)
+      gap: 30px
+    &__icon
+      width: 170px
+      height: 90px
+      @include flex(center, 0, column, space-between)
+      div
+        @extend %body-smaller
+        text-transform: uppercase
+        color: $secondary-accent-10
+      svg
+        min-height: 40px
+  &__contact-us
+    position: absolute
+    top: 60%
+    width: 100%
+    &__card
+      max-width: 970px
+      margin: 0 auto
+      padding: 60px
+      @include flex(center, 30, column, center)
+      background-color: rgba(189, 188, 188, 0.11)
+      backdrop-filter: blur(50px)
+      border: 1px solid rgba(197, 193, 190, 0.5)
+    h3
+      color: $secondary-accent-10
+    p
+      color: $secondary-accent-30
