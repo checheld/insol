@@ -1,0 +1,33 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+.talk-numbers
+  padding: 70px 135px
+  @include bg-image($bi: url('/images/talk-numbers.jpg'))
+  &__container
+    padding-top: 50px
+  &__circles
+    position: relative
+    width: 1170px
+    margin: 0 auto
+    &__secondary
+      position: absolute
+      width: 479px
+      height: 479px
+      top: 20%
+      right: 7%
+      @include bg-image($bi: url('/images/circle_big.png'), $bs: contain)
+  &__approach
+  &__big-number
+    @include font(--fjalla-font, 100, $secondary-accent-10, 400)
+  &__small-number
+    @include font(--fjalla-font, 70, $secondary-accent-10, 400)
+  :is(&__big-number, &__small-number) span
+    font-size: 50px
+  &__description
+    @extend %subtitle-1
+    text-transform: uppercase
+    color: $secondary-accent-10
+  h2
+    margin-bottom: 32px
