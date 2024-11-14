@@ -6,7 +6,10 @@ export default function ProjectsCircle() {
     <div className='projects-circle'>
       <div className='projects-circle__number'>
         <div
-          className='talk-numbers__small-number changed-numbers'
+          className='
+            talk-numbers__circles__small-number 
+            changed-numbers
+          '
           data-end='50'
           data-speed='40'
         >
@@ -14,7 +17,7 @@ export default function ProjectsCircle() {
         </div>
         <span>+</span>
       </div>
-      <div className='talk-numbers__description'>
+      <div className='talk-numbers__circles__description'>
         projects<br />
         per founder
       </div>

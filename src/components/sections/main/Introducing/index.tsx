@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import Image from 'next/image'
+import Download from '@/components/Download';
 import Icons from '@/common/icons';
 import './styles.sass';
 
@@ -41,10 +42,7 @@ export default function Introducing() {
               </Link>
               <Icons.Arrow />
             </button>
-            <div className='introducing__container__info__download'>
-              <Icons.Download />
-              <span>download our presentation</span>
-            </div>
+            <Download />
           </div>
         </div>
       </section>

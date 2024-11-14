@@ -10,7 +10,7 @@
   &__circles
     position: relative
     width: 1170px
-    margin: 0 auto
+    margin: 0 auto 137px
     &__secondary
       position: absolute
       width: 479px
@@ -18,16 +18,31 @@
       top: 20%
       right: 7%
       @include bg-image($bi: url('/images/circle_big.png'), $bs: contain)
-  // &__approach
-  &__big-number
-    display: inline-block
-    @include font(--fjalla-font, 100, $secondary-accent-10, 400)
-  &__small-number
-    display: inline-block
-    @include font(--fjalla-font, 70, $secondary-accent-10, 400)
-  &__description
-    @extend %subtitle-1
-    text-transform: uppercase
-    color: $secondary-accent-10
+    &__big-number
+      display: inline-block
+      @include font(--fjalla-font, 100, $secondary-accent-10, 400)
+    &__small-number
+      display: inline-block
+      @include font(--fjalla-font, 70, $secondary-accent-10, 400)
+    &__description
+      @extend %subtitle-1
+      text-transform: uppercase
+      color: $secondary-accent-10
+  &__approach
+    @include flex(flex-start, 130, row, space-between)
+    &__container
+      @include flex(flex-start, 140, column, space-between)
+      button
+        margin-bottom: 34px
+    &__text
+      p
+        @extend %body-default
+        color: $secondary-accent-30
+        &:not(:last-child)
+          margin-bottom: 50px
+      span
+        text-transform: uppercase
+        @extend %subtitle-1
+        color: $secondary-accent
   h2
     margin-bottom: 32px

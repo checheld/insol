@@ -1,9 +1,12 @@
 'use client'
 
 import { useEffect } from 'react';
+import Link from 'next/link';
 import MainCircles from './components/MainCircles';
 import ProjectsCircle from './components/ProjectsCircle';
 import YearsCircle from './components/YearsCircle';
+import Download from '@/components/Download';
+import Icons from '@/common/icons';
 import './styles.sass'
 
 export default function TalkNumbers() {
@@ -41,7 +44,39 @@ export default function TalkNumbers() {
         </div>
         <YearsCircle />
       </div>
-      <div className='talk-numbers__approach'></div>
+      <div className='talk-numbers__approach'>
+        <div className='talk-numbers__approach__container'>
+          <h2>
+            why you should<br />
+            choose us?
+          </h2>
+          <div>
+            <button className='button terracotta'>
+              <Link href='/about'>
+                learn about us
+              </Link>
+              <Icons.Arrow />
+            </button>
+            <Download />
+          </div>
+        </div>
+        <div className='talk-numbers__approach__text'>
+          <p>
+            Business audit <span>before the agreement -</span><br />
+            we listen to and detect customer's needs, analyze his business processes<br />
+            and automate these processes.
+          </p>
+          <p>
+            <span>A unique motivating employees approach</span><br />
+            We set a percentage depending on activity and participation in the team,<br />
+            which is used to calculate the employee’s income from income from his project.
+          </p>
+          <p>
+            We choose to join the team those specialists whose strengths are not in tech tools,<br />
+            but in <span>the level of immersion</span> in the customer’s business area.
+          </p>
+        </div>
+      </div>
     </section>
   );
 }
