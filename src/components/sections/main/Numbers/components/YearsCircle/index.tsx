@@ -10,8 +10,12 @@ export default function YearsCircles() {
         He has
       </p>
       <div className='years-circle__container'>
-        <div className='talk-numbers__small-number years-circle__number'>
-          14
+        <div
+          className='talk-numbers__small-number years-circle__number changed-numbers'
+          data-end='14'
+          data-speed='143'
+        >
+          0
         </div>
         <div className='talk-numbers__description'>
           years<br />

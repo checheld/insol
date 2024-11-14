@@ -8,17 +8,28 @@ import './styles.sass'
 
 export default function TalkNumbers() {
 
-  //   const container = document.querySelector('.talk-numbers')
-  //   const changedNumbers = document.querySelectorAll('.changed-numbers')
-  //   const numberTop = container?.getBoundingClientRect().top
-  //   const start = +
-  //     useEffect(() => {
-  //       window.addEventListener('scroll', function onScroll() {
-  //         if (this.window.pageYOffset > numberTop! - window.innerHeight(/2) {
+  useEffect(() => {
+    const container = document.querySelector('.talk-numbers')
+    const changedNumbers = document.querySelectorAll('.changed-numbers')
+    if (container && changedNumbers) {
+      const containerTop = container.getBoundingClientRect().top
+      window.addEventListener('scroll', function onScroll() {
+        if (window.pageYOffset > containerTop - window.innerHeight / 2) {
+          this.removeEventListener('scroll', onScroll);
+          changedNumbers.forEach((number) => {
+            const speed = Number((number as HTMLElement).dataset.speed)
+            const interval = setInterval(function () {
+              let start = Number(number.innerHTML)
+              number.innerHTML = String(++start)
+              const end = Number((number as HTMLElement).dataset.end)
+              if (start == end) clearInterval(interval);
+            }, speed);
+          })
+        }
+      });
+    }
+  }, [])
 
-  //         })
-  //     })
-  // }, [])
   return (
     <section className='talk-numbers'>
       <h2>let’s talk numbers!</h2>

@@ -4,8 +4,15 @@ export default function ProjectsCircle() {
 
   return (
     <div className='projects-circle'>
-      <div className='talk-numbers__small-number projects-circle__number'>
-        50<span>+</span>
+      <div className='projects-circle__number'>
+        <div
+          className='talk-numbers__small-number changed-numbers'
+          data-end='50'
+          data-speed='40'
+        >
+          0
+        </div>
+        <span>+</span>
       </div>
       <div className='talk-numbers__description'>
         projects<br />

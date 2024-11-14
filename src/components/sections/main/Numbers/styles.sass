@@ -18,13 +18,13 @@
       top: 20%
       right: 7%
       @include bg-image($bi: url('/images/circle_big.png'), $bs: contain)
-  &__approach
+  // &__approach
   &__big-number
+    display: inline-block
     @include font(--fjalla-font, 100, $secondary-accent-10, 400)
   &__small-number
+    display: inline-block
     @include font(--fjalla-font, 70, $secondary-accent-10, 400)
-  :is(&__big-number, &__small-number) span
-    font-size: 50px
   &__description
     @extend %subtitle-1
     text-transform: uppercase

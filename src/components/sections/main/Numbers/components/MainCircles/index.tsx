@@ -5,8 +5,15 @@ export default function MainCircles() {
   return (
     <div className='main-circles'>
       <div className='main-circles__customers'>
-        <div className='talk-numbers__big-number main-circles__customers__number'>
-          30<span>+</span>
+        <div className='main-circles__customers__number'>
+          <div
+            className='talk-numbers__big-number changed-numbers'
+            data-end='30'
+            data-speed='67'
+          >
+            0
+          </div>
+          <span>+</span>
         </div>
         <div className='talk-numbers__description'>
           satisfied<br />
@@ -14,8 +21,15 @@ export default function MainCircles() {
         </div>
       </div>
       <div className='main-circles__projects'>
-        <div className='talk-numbers__big-number main-circles__projects__number'>
-          100<span>+</span>
+        <div className='main-circles__projects__number'>
+          <div
+            className='talk-numbers__big-number changed-numbers'
+            data-end='100'
+            data-speed='20'
+          >
+            0
+          </div>
+          <span>+</span>
         </div>
         <div className='talk-numbers__description'>
           projects<br />
@@ -23,8 +37,12 @@ export default function MainCircles() {
         </div>
       </div>
       <div className='main-circles__countries'>
-        <div className='talk-numbers__small-number main-circles__countries__number'>
-          14
+        <div
+          className='main-circles__countries__number talk-numbers__small-number changed-numbers'
+          data-end='14'
+          data-speed='143'
+        >
+          0
         </div>
         <div className='talk-numbers__description'>
           countries
