@@ -1,7 +1,6 @@
 import './styles.sass'
 
 export default function ProjectsCircle() {
-
   return (
     <div className='projects-circle'>
       <div className='projects-circle__number'>
@@ -18,9 +17,10 @@ export default function ProjectsCircle() {
         <span>+</span>
       </div>
       <div className='talk-numbers__circles__description'>
-        projects<br />
+        projects
+        <br />
         per founder
       </div>
     </div>
-  );
+  )
 }

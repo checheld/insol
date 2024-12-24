@@ -3,7 +3,9 @@
     "browser": true,
     "es2021": true
   },
-  "extends": ["standard-with-typescript", "plugin:react/recommended"],
+  "extends": ["next", "prettier"],
+  "parser": "@typescript-eslint/parser",
+
   "overrides": [
     {
       "env": {
@@ -16,15 +18,17 @@
     }
   ],
   "parserOptions": {
-    "ecmaVersion": "latest",
+    // "ecmaVersion": "latest",
+    // "sourceType": "module"
+    "project": "./tsconfig.json",
     "sourceType": "module"
   },
-  "plugins": ["react"],
+  "plugins": ["@typescript-eslint", "simple-import-sort", "react", "react-hooks"],
   "rules": {
     "import/no-unresolved": "off",
     "import/extensions": "off",
     "no-var": "error",
-    "semi": "error",
+    "semi": "off",
 
     "no-multi-spaces": "error",
     "space-in-parens": "error",
