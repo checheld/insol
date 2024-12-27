@@ -1,5 +1,5 @@
 @use './mixin.sass' as *
-  
+
 %body-large
   @include fontForTitles(--karla-font, 24, 300, 30)
 
@@ -17,3 +17,7 @@
 
 %subtitle-2
   @include fontForTitles(--fjalla-font, 24, 400, 30)
+
+%blur
+  background: rgba(189, 188, 188, 0.11)
+  backdrop-filter: blur(50px)

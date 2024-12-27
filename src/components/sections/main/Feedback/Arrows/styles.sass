@@ -1,0 +1,50 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+.arrows
+  @include flex(center, 90, row, flex-end)
+
+  &__left
+    position: relative
+
+    &__arrow
+      position: absolute
+      top: 38%
+      left: 20%
+      transform: rotate(-180deg)
+      transition: all .4s linear
+
+  &__right
+    position: relative
+
+    &__arrow
+      position: absolute
+      top: 35%
+      right: 20%
+      transition: all .4s linear
+
+  &__circle
+    width: 60px
+    height: 60px
+    border-radius: 50%
+    border: 1px solid $primary-white
+    background-color: transparent
+    transition: all .4s linear
+
+  button
+    cursor: pointer
+    border: none
+    background-color: transparent
+
+    &:hover
+      .arrows
+
+        &__circle
+          transform: scale(0.8)
+
+        &__left__arrow
+          left: -10%
+
+        &__right__arrow
+          right: -10%

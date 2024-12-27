@@ -86,8 +86,7 @@
       margin: 0 auto
       padding: 60px
       @include flex(center, 30, column, center)
-      background-color: rgba(189, 188, 188, 0.11)
-      backdrop-filter: blur(50px)
+      @extend %blur
       border: 1px solid rgba(197, 193, 190, 0.5)
     h3
       color: $secondary-accent-10

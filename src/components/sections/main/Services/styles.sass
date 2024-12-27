@@ -28,15 +28,15 @@
         width: 100%
       details[open]
         animation: slide .3s ease-in-out
-        summary:before 
+        summary:before
           content: ''
           width: 25px
           height: 1px
           background: url('/images/line.svg')
-      summary 
+      summary
         cursor: pointer
         display: block
-      summary::-webkit-details-marker 
+      summary::-webkit-details-marker
         display: none
       summary::before
         content: ''
@@ -46,10 +46,10 @@
         transition: 0.4s
         float: right
 
-@keyframes slide 
-  0%    
+@keyframes slide
+  0%
     opacity: 0
     transform: translate(0, -10px)
-  100%  
+  100%
     opacity: 1
     transform: translate(0, 0)
