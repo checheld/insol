@@ -1,0 +1,67 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+.filesInput
+  position: relative
+  width: 100%
+  max-width: 670px
+  min-height: 70px
+  padding: 25px
+  @include flex(center, 10, column, center)
+  z-index: 10
+  outline: 2px dashed rgba(113, 109, 105, 1)
+  background-color: transparent
+
+  &__container
+    @include flex(center, 5, row, center)
+
+  &__list
+    @include flex(center, 5, row, center)
+    flex-wrap: wrap
+
+  &__item
+    position: relative
+    width: 70px
+    height: 40px
+    padding: 10px
+    border: 1px solid rgba(113, 109, 105, 1)
+    border-radius: 5px
+
+    &__type
+      @extend %body-smaller
+      color: $secondary-grey
+
+    &__close
+      position: absolute
+      top: 0px
+      right: 5px
+      @include fontForTitles(--karla-font, 10, 300, 20)
+      color: $secondary-grey
+      cursor: pointer
+
+  input[type=file]
+    position: absolute
+    width: 0.1px
+    height: 0.1px
+    z-index: -10
+    opacity: 0
+
+    &:focus + label
+      outline: 1px solid rgba(113, 109, 105, 1)
+      outline: -webkit-focus-ring-color auto 5px
+
+  label
+    cursor: pointer
+    text-decoration: underline
+    @include fontForTitles(--karla-font, 16, 400, 20)
+    color: $primary-white
+    text-decoration-color: rgba(197, 193, 190, 0.5)
+    transition: 0.3s all
+
+    &:hover
+      opacity: 0.8
+
+  span
+    @extend %body-small
+    color: $secondary-grey

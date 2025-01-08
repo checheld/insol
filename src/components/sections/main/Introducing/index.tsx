@@ -1,31 +1,27 @@
 import Link from 'next/link'
 import Image from 'next/image'
-import Download from '@/components/Download';
-import Icons from '@/common/icons';
-import './styles.sass';
+import Download from '@/components/Download'
+import Icons from '@/common/icons'
+import './styles.sass'
 
 export default function Introducing() {
-
   return (
     <div className='grain'>
       <section className='introducing'>
         <div className='introducing__title'>
           <div>we make</div>
           <p>
-            digital<br />
-            products<br />
+            digital
+            <br />
+            products
+            <br />
             <span>and</span> services
           </p>
           <hr />
         </div>
         <div className='introducing__container'>
           <div className='introducing__container__image'>
-            <Image
-              src='/images/team.png'
-              alt='team'
-              width={524}
-              height={328}
-            />
+            <Image src='/images/team.png' alt='team' width={524} height={328} />
             <div className='introducing__container__image__badge'>
               <div>14</div>
               <p>years of digital experience</p>
@@ -34,12 +30,11 @@ export default function Introducing() {
           <div className='introducing__container__info'>
             <h2>who we are</h2>
             <p>
-              InSol Group, ISG - outsourcing company providing custom development services. InSol Group, ISG - outsourcing company providing custom development services.
+              InSol Group, ISG - outsourcing company providing custom development services. InSol
+              Group, ISG - outsourcing company providing custom development services.
             </p>
             <button className='button terracotta'>
-              <Link href='/about'>
-                more about us
-              </Link>
+              <Link href='/about'>more about us</Link>
               <Icons.Arrow />
             </button>
             <Download />
@@ -54,5 +49,5 @@ export default function Introducing() {
         height={0}
       />
     </div>
-  );
+  )
 }

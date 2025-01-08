@@ -16,6 +16,7 @@ export default function Home() {
       <div className='main__container'>
         <Feedback />
         <ContactUs />
+        <div className='main__container__image' />
       </div>
       <section className='main__feedback'></section>
       <section className='main__contactUs'></section>

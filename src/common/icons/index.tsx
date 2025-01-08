@@ -372,6 +372,23 @@ const FeedbackArrow = ({ classes }: IIcon) => (
   </svg>
 )
 
+const Error = ({ classes }: IIcon) => (
+  <svg
+    className={classes}
+    width='24'
+    height='24'
+    viewBox='0 0 24 24'
+    fill='none'
+    xmlns='http://www.w3.org/2000/svg'
+  >
+    <path
+      d='M11.9987 14.5022C12.5502 14.5022 12.9973 14.9494 12.9973 15.5009C12.9973 16.0524 12.5502 16.4996 11.9987 16.4996C11.4471 16.4996 11 16.0524 11 15.5009C11 14.9494 11.4471 14.5022 11.9987 14.5022ZM11.9945 7C12.3742 6.9997 12.6882 7.2816 12.7381 7.64764L12.7451 7.7494L12.7487 12.251C12.749 12.6652 12.4135 13.0013 11.9993 13.0016C11.6196 13.0019 11.3055 12.72 11.2556 12.354L11.2487 12.2522L11.2451 7.7506C11.2447 7.33639 11.5802 7.00033 11.9945 7Z'
+      fill='#FF512B'
+    />
+    <circle cx='12' cy='12' r='8.5' stroke='#FF512B' />
+  </svg>
+)
+
 const Icons = {
   Arrow,
   Download,
@@ -387,7 +404,8 @@ const Icons = {
   angular,
   msSQL,
   postgresql,
-  FeedbackArrow
+  FeedbackArrow,
+  Error
 }
 
 export default Icons

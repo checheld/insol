@@ -3,3 +3,83 @@
 @use 'src/styles/variables.sass' as *
 
 .contactUs
+  position: relative
+  z-index: 1
+  padding: 70px 135px
+
+  &__container
+    @include flex(flex-start, 0, row, space-between)
+    margin-top: 30px
+
+  &__form
+    @include flex(flex-start, 30, column, center)
+
+    &__privacy
+      @extend %body-smaller
+      color: $secondary-grey
+
+      a
+        @include fontForTitles(--karla-font, 14, 400, 20)
+        color: $primary-white
+        text-decoration: underline
+        text-decoration-color: rgba(197, 193, 190, 0.5)
+        transition: 0.3s all
+
+        &:hover
+          opacity: 0.8
+
+    &__email
+      @include fontForTitles(--karla-font, 18, 400, 20)
+      color: $primary-white
+      text-decoration: underline
+      text-decoration-color: rgba(197, 193, 190, 0.5)
+      transition: 0.3s all
+
+      &:hover
+        opacity: 0.8
+
+    &__button
+      width: 100%
+      @include flex(center, 0, row, flex-end)
+
+    p
+      @include fontForTitles(--karla-font, 18, 400, 20)
+      color: $secondary-grey
+
+  &__steps
+    max-width: 370px
+    @include flex(flex-start, 25, column, center)
+    padding: 30px
+    background-color: rgba(189, 188, 188, 0.11)
+    backdrop-filter: blur(50px)
+    border: 1px solid rgba(113, 109, 105, 1)
+
+    &__step
+      position: relative
+      min-height: 40px
+      @include flex(center, 25, row, flex-start)
+      color: $secondary-grey
+
+      span
+        min-width: 26px
+        min-height: 26px
+        text-align: center
+        padding-top: 2px
+        border: 1px solid $secondary-grey
+        border-radius: 50%
+
+      p, span
+        @extend %body-small
+
+      b
+        @include fontForTitles(--karla-font, 16, 700, 20)
+
+      hr
+        position: absolute
+        width: 35px
+        transform: rotate(90deg)
+        top: 52px
+        left: -4px
+        border: none
+        border-width: 1px
+        border-style: dashed

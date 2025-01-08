@@ -5,4 +5,13 @@
 .main
 
   &__container
+    position: relative
     background-color: rgba(40, 37, 35, 1)
+
+    &__image
+      position: absolute
+      width: 560px
+      height: 709px
+      top: 162px
+      right: 0
+      @include bg-image($bi: url('/images/circles_contact-form.png'), $bs: contain)

@@ -1,29 +1,27 @@
 import type { Metadata } from 'next'
-import localFont from "next/font/local"
+import localFont from 'next/font/local'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import '../styles/global.sass'
 
 const karlaFont = localFont({
   src: '../common/fonts/karla.woff',
-  variable: '--karla-font',
-  weight: '100 900',
+  variable: '--karla-font'
 })
 const fjallaFont = localFont({
   src: '../common/fonts/FjallaOne-Regular.woff',
-  variable: '--fjalla-font',
-  weight: '100 900',
+  variable: '--fjalla-font'
 })
 
 export const metadata: Metadata = {
   title: 'Insol Group',
-  description: 'Insol Group',
-};
+  description: 'Insol Group'
+}
 
 export default function RootLayout({
-  children,
+  children
 }: Readonly<{
-  children: React.ReactNode;
+  children: React.ReactNode
 }>) {
   return (
     <html lang='en'>
@@ -33,5 +31,5 @@ export default function RootLayout({
         <Footer />
       </body>
     </html>
-  );
+  )
 }

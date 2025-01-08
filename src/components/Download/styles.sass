@@ -8,9 +8,11 @@
   width: fit-content
   z-index: 100
   @include flex(center, 13, row, flex-start)
+
   span
     text-transform: capitalize
     @include font(--karla-font, 16, $secondary-accent-30, 400)
+
   &::before
     content: ''
     position: absolute
@@ -23,6 +25,7 @@
     transform-origin: right
     transform: scaleX(0)
     transition: transform .3s ease-in-out
+
   &:hover::before
     transform-origin: left
     transform: scaleX(1)

@@ -1,0 +1,31 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+.budget
+
+  &__list
+    width: 100%
+    @include flex(center, 10, row, flex-start)
+
+  &__element
+    width: 100px
+    height: 40px
+    padding: 10px 20px
+    @include fontForTitles(--karla-font, 14, 700, 20)
+    letter-spacing: -0.015em
+    text-align: center
+    border: 1px solid rgba(113, 109, 105, 1)
+    border-radius: 30px
+    color: $secondary-grey
+    cursor: pointer
+    transition: 0.3s all
+
+    &.active
+      color: $primary-white
+      border-color: $primary-white
+
+  h6
+    margin-bottom: 20px
+    @extend %body-small
+    color: $secondary-grey
