@@ -1,0 +1,93 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+.footer
+  padding: 50px 0
+  background-color: rgb(38 35 33 / 89%)
+  border-top: 1px solid rgba(113, 109, 105, 1)
+
+  &__container
+    max-width: 1170px
+    margin: 0 auto
+
+  &__mainInfo
+    @include flex(flex-start, 32, row, center)
+    margin-bottom: 70px
+
+  &__secInfo
+    @include flex(center, 0, row, space-between)
+
+    &__socialMedia
+      @include flex(center, 20, row, center)
+
+      div
+        width: 50px
+        height: 50px
+        @include flex(center, 0, row, center)
+        border: 1px solid rgba(113, 109, 105, 1)
+        border-radius: 50%
+        cursor: pointer
+        transition: 0.3s all
+
+        &:hover
+          scale: 1.1
+
+    span
+      @extend %body-smaller
+      color: $secondary-accent-10
+
+  &__image
+    width: 568px
+    height: 483px
+    @include bg-image($bi: url('/images/logo_footer.png'), $bs: contain)
+
+  &__links
+    width: 570px
+
+    &__wrapper
+      @include flex(flex-start, 60, column, center)
+
+      h5
+        color: $secondary-accent-10
+
+    &__navigation
+      @include flex(flex-start, 102, row, center)
+
+      li
+        list-style-type: none
+
+        &:not(:last-child)
+          margin-bottom: 20px
+
+        a
+          @extend %body-default
+          color: $secondary-accent-10
+          transition: 0.3s all
+
+          &:hover
+            opacity: 0.8
+
+    &__contacts
+      @include flex(center, 90, row, center)
+
+      div
+        @include flex(center, 16, row, center)
+
+      a
+        @include fontForTitles(--karla-font, 18, 300, 25)
+        color: $secondary-accent-10
+        text-decoration: underline
+        transition: 0.3s all
+
+        &:hover
+          opacity: 0.8
+
+    p
+      @extend %body-default
+      color: $secondary-accent-10
+      margin-bottom: 30px
+
+  hr
+    border: 1px solid rgba(113, 109, 105, 1)
+    margin-bottom: 30px
