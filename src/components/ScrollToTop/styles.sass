@@ -1,0 +1,40 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+.scrollToTop
+  position: fixed
+  cursor: pointer
+  bottom: 35px
+  right: 20px
+  z-index: 1000
+
+  &__circle
+    width: 40px
+    height: 40px
+    border-radius: 50%
+    background-color: $secondary-accent
+    transition: all .4s linear
+    -webkit-box-shadow: 0px 0px 10px 1px rgb(189 182 177 / 70%)
+    -moz-box-shadow: 0px 0px 10px 1px rgb(189 182 177 / 70%)
+    box-shadow: 0px 0px 10px 1px rgb(189 182 177 / 70%)
+
+  &__arrow
+    position: absolute
+    top: 70%
+    left: -17px
+    transform: rotate(-90deg) scale(0.8)
+    transition: all .4s linear
+
+  &:hover
+
+    .scrollToTop__circle
+      scale: 1.1
+
+    .scrollToTop__arrow
+      top: 30%
+
+  &:active
+
+    .scrollToTop__circle
+      scale: 0.9
