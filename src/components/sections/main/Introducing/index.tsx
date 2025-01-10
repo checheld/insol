@@ -33,10 +33,12 @@ export default function Introducing() {
               InSol Group, ISG - outsourcing company providing custom development services. InSol
               Group, ISG - outsourcing company providing custom development services.
             </p>
-            <button className='button terracotta'>
-              <Link href='/about'>more about us</Link>
-              <Icons.Arrow />
-            </button>
+            <Link href='/about'>
+              <button className='button terracotta'>
+                <span>more about us</span>
+                <Icons.Arrow />
+              </button>
+            </Link>
             <Download />
           </div>
         </div>

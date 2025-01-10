@@ -49,7 +49,7 @@ export default function ContactUs() {
     }
   }
   return (
-    <section className='contactUs'>
+    <section className='contactUs' id='contact-us'>
       <h2>Contact Us</h2>
       <div className='contactUs__container'>
         <div className='contactUs__form'>

@@ -27,6 +27,7 @@ body
   font-family: 'Work Sans', sans-serif
   font-size: 14px
   text-decoration: none
+  scroll-behavior: smooth
 
 // *::-webkit-scrollbar 
 //   width: 3px
@@ -57,27 +58,42 @@ body
   border-radius: 30px
   text-transform: capitalize
   @extend %body-small
+
   svg
     transition: 0.4s all
+
   &.terracotta
     background-color: $secondary-accent
     transition: background-color 0.4s, box-shadow 0.2s 0.3s
-    a, span
+
+    span
       @include font(--karla-font, 16, $secondary-accent-10, 700, 20)
+
     &:hover
       background-color: rgba(123, 57, 9, 1)
       border-color: $secondary-grey
       box-shadow: 0 0 0 1px $secondary-grey, 0 0 0 3px rgba(123, 57, 9, 1)
+
       svg
         margin-left: 3px
+
   &.white
+    @include font(--karla-font, 16, $secondary-accent, 700, 20)
     background-color: $secondary-accent-10
     transition: background-color 0.4s, box-shadow 0.2s 0.3s
-    a
-      @include font(--karla-font, 16, $secondary-accent, 700, 20)
+
     &:hover
       background-color: $secondary-accent-30
       box-shadow: 0 0 0 1px $secondary-accent-30, 0 0 0 3px $secondary-accent-10
+
+  &.transparent
+    @include font(--karla-font, 16, $primary-white, 700, 20)
+    background-color: transparent
+    transition: background-color 0.4s, box-shadow 0.2s 0.3s
+
+    &:hover
+      background-color: $secondary-accent
+      box-shadow: 0 0 0 1px $secondary-accent-30, 0 0 0 3px $secondary-accent
 
 h1
   @include fontForTitles(--fjalla-font, 80, 400, 70)

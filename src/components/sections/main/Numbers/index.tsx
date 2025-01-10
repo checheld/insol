@@ -1,16 +1,15 @@
 'use client'
 
-import { useEffect } from 'react';
-import Link from 'next/link';
-import MainCircles from './components/MainCircles';
-import ProjectsCircle from './components/ProjectsCircle';
-import YearsCircle from './components/YearsCircle';
-import Download from '@/components/Download';
-import Icons from '@/common/icons';
+import { useEffect } from 'react'
+import Link from 'next/link'
+import MainCircles from './components/MainCircles'
+import ProjectsCircle from './components/ProjectsCircle'
+import YearsCircle from './components/YearsCircle'
+import Download from '@/components/Download'
+import Icons from '@/common/icons'
 import './styles.sass'
 
 export default function TalkNumbers() {
-
   useEffect(() => {
     const container = document.querySelector('.talk-numbers')
     const changedNumbers = document.querySelectorAll('.changed-numbers')
@@ -18,18 +17,18 @@ export default function TalkNumbers() {
       const containerTop = container.getBoundingClientRect().top
       window.addEventListener('scroll', function onScroll() {
         if (window.pageYOffset > containerTop - window.innerHeight / 2) {
-          this.removeEventListener('scroll', onScroll);
-          changedNumbers.forEach((number) => {
+          this.removeEventListener('scroll', onScroll)
+          changedNumbers.forEach(number => {
             const speed = Number((number as HTMLElement).dataset.speed)
             const interval = setInterval(function () {
               let start = Number(number.innerHTML)
               number.innerHTML = String(++start)
               const end = Number((number as HTMLElement).dataset.end)
-              if (start == end) clearInterval(interval);
-            }, speed);
+              if (start == end) clearInterval(interval)
+            }, speed)
           })
         }
-      });
+      })
     }
   }, [])
 
@@ -47,36 +46,42 @@ export default function TalkNumbers() {
       <div className='talk-numbers__approach'>
         <div className='talk-numbers__approach__container'>
           <h2>
-            why you should<br />
+            why you should
+            <br />
             choose us?
           </h2>
           <div>
-            <button className='button terracotta'>
-              <Link href='/about'>
-                learn about us
-              </Link>
-              <Icons.Arrow />
-            </button>
+            <Link href='/about'>
+              <button className='button terracotta'>
+                <span> learn about us</span>
+                <Icons.Arrow />
+              </button>
+            </Link>
             <Download />
           </div>
         </div>
         <div className='talk-numbers__approach__text'>
           <p>
-            Business audit <span>before the agreement -</span><br />
-            we listen to and detect customer's needs, analyze his business processes<br />
+            Business audit <span>before the agreement -</span>
+            <br />
+            we listen to and detect customer&#x27;s needs, analyze his business processes
+            <br />
             and automate these processes.
           </p>
           <p>
-            <span>A unique motivating employees approach</span><br />
-            We set a percentage depending on activity and participation in the team,<br />
+            <span>A unique motivating employees approach</span>
+            <br />
+            We set a percentage depending on activity and participation in the team,
+            <br />
             which is used to calculate the employee’s income from income from his project.
           </p>
           <p>
-            We choose to join the team those specialists whose strengths are not in tech tools,<br />
+            We choose to join the team those specialists whose strengths are not in tech tools,
+            <br />
             but in <span>the level of immersion</span> in the customer’s business area.
           </p>
         </div>
       </div>
     </section>
-  );
+  )
 }
