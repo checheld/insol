@@ -1,0 +1,20 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+@media (max-width: 1250px)
+
+  .feedback
+    padding: 70px 50px
+
+@media (max-width: 770px)
+
+  .feedback
+    padding: 70px 30px 50px
+
+    &__container
+      margin-bottom: 40px
+
+    &__quote__wrapper > blockquote
+      font-size: 26px
+      line-height: 30px

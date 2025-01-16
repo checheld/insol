@@ -42,8 +42,11 @@
       width: 100%
       @include flex(center, 0, row, flex-end)
 
+    details
+      display: none
+
     p
-      @include fontForTitles(--karla-font, 18, 400, 20)
+      @extend %body-default
       color: $secondary-grey
 
   &__steps
@@ -83,3 +86,6 @@
         border: none
         border-width: 1px
         border-style: dashed
+
+    h5
+      color: $primary-white

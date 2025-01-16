@@ -6,6 +6,7 @@ import Services from '@/components/sections/main/Services'
 import Skills from '@/components/sections/main/Skills'
 import ScrollToTop from '@/components/ScrollToTop'
 import './styles/styles.sass'
+import './styles/media.sass'
 
 export default function Home() {
   return (

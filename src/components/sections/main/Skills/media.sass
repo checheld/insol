@@ -1,0 +1,63 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+@container skills (width < 1200px)
+
+  .skills
+
+    &__contact-us
+      top: 56%
+
+    &__technologies
+      flex-direction: column
+
+      &__description
+        max-width: 100%
+        padding: 0px 50px 30px
+
+        h2
+          margin-bottom: 20px
+
+      &__icons
+        margin: 0 auto
+
+@container skills (width < 1000px)
+
+  .skills__contact-us
+    top: 57%
+
+    &__card
+      max-width: 504px
+      padding: 50px
+
+@container skills (width < 770px)
+
+  .skills
+
+    &__technologies
+
+      &__description
+        padding: 0 30px 30px
+
+      &__icons
+        gap: 20px
+
+      &__icon
+        width: 156px
+
+    &__list__skill
+
+      &.income > div
+        max-width: 90px
+
+      &.reduction > div
+        max-width: 100px
+
+      div
+        font-size: 20px
+        line-height: 26px
+
+      p
+        font-size: 14px
+        line-height: 20px

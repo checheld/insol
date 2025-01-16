@@ -7,6 +7,7 @@ import FilesInput from '@/components/FilesInput'
 import { validateEmail, validateField } from '@/common/validation'
 import Icons from '@/common/icons'
 import './styles.sass'
+import './media.sass'
 
 const steps = [
   'We’ll review your requiry.',
@@ -98,6 +99,20 @@ export default function ContactUs() {
             </a>
             .
           </span>
+          <details>
+            <summary>
+              <h5>The Next Steps</h5>
+            </summary>
+            <div>
+              {steps.map((el, i) => (
+                <div className='contactUs__steps__step' key={i}>
+                  <span>{i + 1}</span>
+                  {i !== 4 && <hr />}
+                  {i === 3 ? <b>{el}</b> : <p>{el}</p>}
+                </div>
+              ))}
+            </div>
+          </details>
           <div className='contactUs__form__button'>
             <button className='button terracotta' onClick={handleSubmit}>
               <span>contact us</span>
@@ -106,6 +121,7 @@ export default function ContactUs() {
           </div>
         </div>
         <div className='contactUs__steps'>
+          <h5>The Next Steps</h5>
           {steps.map((el, i) => (
             <div className='contactUs__steps__step' key={i}>
               <span>{i + 1}</span>

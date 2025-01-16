@@ -6,23 +6,31 @@
   padding: 90px 40px 40px
   background: $primary-bg-text
   @include bg-image($bi: url('/images/home_banner_circles_desktop.png'))
+  container: introducing / inline-size
+
   &__title
     width: fit-content
     margin: 0 auto 50px
     text-transform: uppercase
+
     div, span
       @include font(--fjalla-font, 90, $secondary-accent, 400)
+
     p
       padding: 0 0 45px 121px
       @include font(--fjalla-font, 90, $secondary-accent-10, 400)
+
     hr
       width: 70px
       margin-left: 121px
       border: 2px solid $secondary-accent
+
   &__container
     @include flex(center, 130, row, center)
+
     &__image
       position: relative
+
       &__badge
         position: absolute
         top: 36px
@@ -38,22 +46,28 @@
           margin-top: 27px
           margin-bottom: 13px
           @include font(--karla-font, 50, $secondary-accent-10, 800, 26)
+
         p
           text-transform: uppercase
           @include font(--karla-font, 10, $secondary-accent-10, 700, 12)
+
     &__info
+
+      &__links
+        @include flex(flex-start, 30, column, flex-start)
+
       h2
         margin-bottom: 30px
+
       p
         max-width: 570px
         margin-bottom: 40px
         @extend %body-default
         color: $secondary-accent-30
-      button
-        margin-bottom: 30px
 
 .grain
   position: relative
+
   &__texture
     position: absolute
     top: 0

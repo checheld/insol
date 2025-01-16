@@ -1,5 +1,6 @@
 import Icons from '@/common/icons'
 import './styles.sass'
+import './media.sass'
 
 const elements = [
   {
@@ -25,7 +26,6 @@ const elements = [
 ]
 
 export default function Services() {
-
   return (
     <section className='services'>
       <h2>services</h2>
@@ -33,7 +33,7 @@ export default function Services() {
         {elements.map((el, i) => (
           <div className='services__list__element' key={i}>
             {el.icon}
-            <details name='exclusive'>
+            <details>
               <summary>
                 <h3>{el.name}</h3>
               </summary>
@@ -43,5 +43,5 @@ export default function Services() {
         ))}
       </div>
     </section>
-  );
+  )
 }

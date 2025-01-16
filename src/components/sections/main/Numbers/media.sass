@@ -1,0 +1,89 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+@container talk-numbers (width < 1200px)
+
+  .talk-numbers
+
+    &__wrapper
+      width: 687px
+
+    &__circles
+      height: 840px
+      margin-bottom: 95px
+
+      &__secondary
+        display: none
+
+      &__description
+        font-size: 26px
+        line-height: 30px
+
+    &__approach
+      flex-direction: column
+      gap: 30px
+
+      &__container
+
+        & > div
+          display: none
+
+        h2
+          white-space: normal
+
+      &__text
+
+        p
+          &:first-child
+
+            br
+              display: none
+
+          &:not(:last-child)
+            margin-bottom: 30px
+
+        span
+          font-size: 26px
+          line-height: 30px
+
+    h2
+      margin-bottom: 0
+
+    &__links
+      width: 100%
+      @include flex(center, 30, row, flex-end)
+      margin-top: 20px
+
+  .years-circle
+    top: 55%
+    right: 7%
+
+    &__number
+      margin-bottom: 80px
+
+    p
+      margin-bottom: 8px
+
+  .projects-circle
+    right: auto
+    left: 7%
+    top: 63%
+
+    &__number
+      margin-bottom: 105px
+
+  .main-circles
+
+    &__customers
+      left: 44%
+
+      &__number
+        margin-bottom: 110px
+
+    &__small-circe
+      right: 35%
+      bottom: -24px
+
+    &__projects__number
+      margin-bottom: 90px

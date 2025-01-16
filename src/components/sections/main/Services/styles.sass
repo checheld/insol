@@ -9,35 +9,47 @@
   border-top: 1px solid rgba(197, 193, 190, 0.5)
   border-bottom: 1px solid rgba(197, 193, 190, 0.5)
   backdrop-filter: blur(50px)
+
   &__list
     width: 870px
+
     &__element
       width: 100%
       padding: 25px 0
       @include flex(center, 20, row, flex-start)
+
       &:not(:last-child)
         border-bottom: 1px solid rgba(197, 193, 190, 0.3)
+
       h3
         color: $secondary-accent-10
+
       p
         max-width: 620px
         margin-top: 20px
         @extend %body-small
         color: $secondary-accent-30
+
       details
         width: 100%
+
       details[open]
         animation: slide .3s ease-in-out
+
         summary:before
           content: ''
           width: 25px
           height: 1px
+          margin-top: 12px
           background: url('/images/line.svg')
+
       summary
         cursor: pointer
         display: block
+
       summary::-webkit-details-marker
         display: none
+
       summary::before
         content: ''
         width: 25px
@@ -47,9 +59,11 @@
         float: right
 
 @keyframes slide
+
   0%
     opacity: 0
     transform: translate(0, -10px)
+
   100%
     opacity: 1
     transform: translate(0, 0)

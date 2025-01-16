@@ -3,6 +3,7 @@ import Image from 'next/image'
 import Download from '@/components/Download'
 import Icons from '@/common/icons'
 import './styles.sass'
+import './media.sass'
 
 export default function Introducing() {
   return (
@@ -33,13 +34,15 @@ export default function Introducing() {
               InSol Group, ISG - outsourcing company providing custom development services. InSol
               Group, ISG - outsourcing company providing custom development services.
             </p>
-            <Link href='/about'>
-              <button className='button terracotta'>
-                <span>more about us</span>
-                <Icons.Arrow />
-              </button>
-            </Link>
-            <Download />
+            <div className='introducing__container__info__links'>
+              <Link href='/about'>
+                <button className='button terracotta'>
+                  <span>more about us</span>
+                  <Icons.Arrow />
+                </button>
+              </Link>
+              <Download />
+            </div>
           </div>
         </div>
       </section>

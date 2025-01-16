@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import Arrows from './Arrows'
 import './styles.sass'
+import './media.sass'
 
 const feedback = [
   {

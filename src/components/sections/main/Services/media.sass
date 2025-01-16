@@ -1,0 +1,28 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+@media (max-width: 1300px)
+
+  .services
+    gap: 50px
+    justify-content: space-between
+    padding: 70px 50px
+
+    &__list
+      width: 100%
+
+@media (max-width: 770px)
+
+  .services
+
+    padding: 50px 30px
+
+    &__list
+
+      &__element
+        padding: 10px 0
+
+        svg
+          width: 69px
+          height: 69px

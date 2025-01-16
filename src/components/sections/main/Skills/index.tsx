@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Icons from '@/common/icons'
 import './styles.sass'
+import './media.sass'
 
 const technologies = [
   {
@@ -74,22 +75,24 @@ export default function Skills() {
   return (
     <section className='skills'>
       <div className='skills__list'>
-        <h2>customer needs we solve</h2>
-        <div className='skills__list__container'>
-          {skills.map((el, i) => (
-            <div className={`skills__list__skill ${el.identifier}`} key={i}>
-              <div>{el.title}</div>
-              <p>{el.description}</p>
-            </div>
-          ))}
+        <div className='skills__list__wrapper'>
+          <h2>customer needs we solve</h2>
+          <div className='skills__list__container'>
+            {skills.map((el, i) => (
+              <div className={`skills__list__skill ${el.identifier}`} key={i}>
+                <div>{el.title}</div>
+                <p>{el.description}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
       <div className='skills__technologies'>
         <div className='skills__technologies__description'>
           <h2>we use latest technologies</h2>
           <p>
-            With our innovative approach and proven tracks, we'll take your business strategy to the
-            next level.
+            With our innovative approach and proven tracks, we&apos;ll take your business strategy
+            to the next level.
           </p>
         </div>
         <div className='skills__technologies__icons'>

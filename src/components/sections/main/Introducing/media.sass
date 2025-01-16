@@ -1,0 +1,33 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+@container introducing (width < 970px)
+
+  .introducing
+
+    &__title
+      width: 508px
+      margin: 14px auto 50px
+
+      div, span
+        @include font(--fjalla-font, 60, $secondary-accent, 400)
+
+      p
+        @include font(--fjalla-font, 60, $secondary-accent-10, 400)
+
+    &__container
+      width: 508px
+      flex-direction: column
+      gap: 50px
+      margin: 0 auto
+
+      &__info__links
+        flex-direction: row
+        align-items: center
+        padding-bottom: 30px
+
+@media (max-width: 770px)
+
+  .introducing
+    padding: 90px 30px 40px

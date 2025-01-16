@@ -1,0 +1,84 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+@media (max-width: 1250px)
+
+  .contactUs
+    padding: 70px 50px
+
+@media (max-width: 1050px)
+
+  .contactUs
+    max-width: 686px
+    margin: 0 auto
+
+    &__steps
+      display: none
+
+    &__form
+
+      &__button
+        justify-content: center
+
+        button
+          width: 245px
+
+      details
+        display: block
+        width: 100%
+        padding: 30px
+        background-color: rgba(189, 188, 188, 0.11)
+        backdrop-filter: blur(50px)
+        border: 1px solid rgba(113, 109, 105, 1)
+
+      details[open]
+        animation: slide .3s ease-in-out
+        & > div
+          @include flex(flex-start, 25, column, center)
+          padding-top: 20px
+
+        summary:before
+          content: ''
+          transform: rotate(-180deg)
+          transition: all .4s linear
+
+      summary
+        cursor: pointer
+        display: block
+        color: $primary-white
+
+      summary::-webkit-details-marker
+        display: none
+
+      summary::before
+        content: ''
+        width: 14px
+        height: 6px
+        margin-top: 7px
+        background: url('/images/expand.svg')
+        transition: 0.4s
+        float: right
+
+    &__container
+      justify-content: center
+
+@media (max-width: 770px)
+
+  .contactUs
+    max-width: 100%
+    padding: 70px 30px
+
+    &__form
+      width: 100%
+
+  .filesInput
+    max-width: 100%
+
+@keyframes slide
+  0%
+    opacity: 0
+    transform: translate(0, -10px)
+  100%
+    opacity: 1
+    transform: translate(0, 0)

@@ -3,14 +3,21 @@
 @use 'src/styles/variables.sass' as *
 
 .talk-numbers
-  padding: 70px 135px
+  padding: 70px 0
   @include bg-image($bi: url('/images/talk-numbers.jpg'))
+  container: talk-numbers / inline-size
+
+  &__wrapper
+    width: 1170px
+    margin: 0 auto
+
   &__container
     padding-top: 50px
+
   &__circles
     position: relative
-    width: 1170px
     margin: 0 auto 137px
+
     &__secondary
       position: absolute
       width: 479px
@@ -18,31 +25,47 @@
       top: 20%
       right: 7%
       @include bg-image($bi: url('/images/circle_big.png'), $bs: contain)
+
     &__big-number
       display: inline-block
       @include font(--fjalla-font, 100, $secondary-accent-10, 400)
+
     &__small-number
       display: inline-block
       @include font(--fjalla-font, 70, $secondary-accent-10, 400)
+
     &__description
       @extend %subtitle-1
       text-transform: uppercase
       color: $secondary-accent-10
+
   &__approach
     @include flex(flex-start, 130, row, space-between)
+
     &__container
       @include flex(flex-start, 140, column, space-between)
+
       button
         margin-bottom: 34px
+
+      h2
+        white-space: pre
+
     &__text
+
       p
         @extend %body-default
         color: $secondary-accent-30
         &:not(:last-child)
           margin-bottom: 50px
+
       span
         text-transform: uppercase
         @extend %subtitle-1
         color: $secondary-accent
+
+  &__links
+    display: none
+
   h2
     margin-bottom: 32px
