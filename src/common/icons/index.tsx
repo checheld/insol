@@ -577,6 +577,35 @@ const Logo = ({ classes }: IIcon) => (
   </svg>
 )
 
+const Burger = ({ classes }: IIcon) => (
+  <svg
+    className={classes}
+    width='22'
+    height='18'
+    viewBox='0 0 22 18'
+    fill='none'
+    xmlns='http://www.w3.org/2000/svg'
+  >
+    <path d='M1 1H20' stroke='white' strokeWidth='2' strokeLinecap='round' />
+    <path d='M4 9L17 9' stroke='white' strokeWidth='2' strokeLinecap='round' />
+    <path d='M1 17H20' stroke='white' strokeWidth='2' strokeLinecap='round' />
+  </svg>
+)
+
+const Close = ({ classes }: IIcon) => (
+  <svg
+    className={classes}
+    width='21'
+    height='20'
+    viewBox='0 0 21 20'
+    fill='none'
+    xmlns='http://www.w3.org/2000/svg'
+  >
+    <path d='M1 2L19 18' stroke='white' strokeWidth='2' strokeLinecap='round' />
+    <path d='M1 18L18.1429 2' stroke='white' strokeWidth='2' strokeLinecap='round' />
+  </svg>
+)
+
 const Icons = {
   Arrow,
   Download,
@@ -601,7 +630,9 @@ const Icons = {
   Linkedin,
   Instagram,
   Facebook,
-  Logo
+  Logo,
+  Burger,
+  Close
 }
 
 export default Icons

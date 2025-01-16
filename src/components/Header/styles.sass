@@ -6,7 +6,7 @@
   position: fixed
   width: 100%
   top: 0
-  z-index: 1000
+  z-index: 999
   padding: 20px 135px
   @include flex(center, 0, row, space-between)
   transition: 0.3s all
@@ -26,6 +26,14 @@
 
   &__container
     @include flex(center, 60, row, center)
+
+    &__burger
+      display: none
+      cursor: pointer
+      transition: 0.3s all
+
+      &:hover
+        opacity: 0.8
 
     a
       @include fontForTitles(--karla-font, 18, 400, 30)

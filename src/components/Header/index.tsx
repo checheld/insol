@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
+import HeaderMenu from './HeaderMenu'
 import Icons from '@/common/icons'
 import './styles.sass'
 import './media.sass'
@@ -38,19 +39,36 @@ export default function Header() {
     return () => window.removeEventListener('scroll', checkScrollDirection)
   }, [prevScrollPosition])
 
+  const handleOpen = () => {
+    const menu = document.getElementById('menu')
+    menu!.classList.add('expand')
+  }
+
   return (
-    <div className={`header ${color} ${isHide ? 'hide' : ''}`}>
-      <Link href='/'>
-        <Icons.Logo />
-      </Link>
-      <div className='header__container'>
-        <Link href='/about'>About</Link>
-        <Link href='/services'>Services</Link>
-        <Link href='/cases'>Cases</Link>
-        <Link href='#contact-us'>
-          <button className='button transparent' children='Hire InSol Group' />
+    <>
+      <div className={`header ${color} ${isHide ? 'hide' : ''}`}>
+        <Link href='/'>
+          <Icons.Logo />
         </Link>
+        <div className='header__container'>
+          <Link className='header__container link' href='/about'>
+            About
+          </Link>
+          <Link className='header__container link' href='/services'>
+            Services
+          </Link>
+          <Link className='header__container link' href='/cases'>
+            Cases
+          </Link>
+          <Link href='#contact-us'>
+            <button className='button transparent' children='Hire InSol Group' />
+          </Link>
+          <div className='header__container__burger' onClick={handleOpen}>
+            <Icons.Burger />
+          </div>
+        </div>
       </div>
-    </div>
+      <HeaderMenu />
+    </>
   )
 }
