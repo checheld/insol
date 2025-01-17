@@ -28,16 +28,16 @@
 
     &__big-number
       display: inline-block
-      @include font(--fjalla-font, 100, $secondary-accent-10, 400)
+      @include font(--fjalla-font, 100, $primary-white, 400)
 
     &__small-number
       display: inline-block
-      @include font(--fjalla-font, 70, $secondary-accent-10, 400)
+      @include font(--fjalla-font, 70, $primary-white, 400)
 
     &__description
       @extend %subtitle-1
       text-transform: uppercase
-      color: $secondary-accent-10
+      color: $primary-white
 
   &__approach
     @include flex(flex-start, 130, row, space-between)

@@ -7,31 +7,38 @@
   width: 674px
   height: 637px
   @include bg-image($bi: url('/images/circle_30.png'), $bs: contain, $bp: center right)
+
   &__customers
     position: absolute
     top: 42%
     left: 43%
     text-align: center
+
     &__number
-      margin-bottom: 100px
+      margin-bottom: 110px
+
   &__projects
     position: absolute
     width: 230px
     top: 56px
     @include bg-image($bi: url('/images/circle_100.png'), $bs: contain, $bp: top center)
     text-align: center
+
     &__number
-      margin-bottom: 80px
+      margin-bottom: 90px
       padding-top: 60px
+
   &__countries
     position: absolute
     width: 200px
     right: 30px
     @include bg-image($bi: url('/images/circle_14.png'), $bs: contain, $bp: top center)
     text-align: center
+
     &__number
       margin-bottom: 85px
       padding-top: 60px
+
   &__small-circe
     position: absolute
     width: 55px
@@ -39,5 +46,6 @@
     right: 51px
     bottom: 83px
     @include bg-image($bi: url('/images/circle_small.png'))
+
   span
-    @include font(--fjalla-font, 50, $secondary-accent-10, 400)
+    @include font(--fjalla-font, 50, $primary-white, 400)

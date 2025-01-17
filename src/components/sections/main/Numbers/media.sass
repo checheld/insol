@@ -87,3 +87,163 @@
 
     &__projects__number
       margin-bottom: 90px
+
+@container talk-numbers (width < 700px)
+
+  .talk-numbers
+
+    &__wrapper
+      width: 100%
+      padding: 0 30px
+
+    &__container
+      padding-top: 40px
+
+    &__circles
+      width: 320px
+      height: 550px
+
+      &__big-number
+        font-size: 50px
+        line-height: 40px
+
+      &__small-number
+        font-size: 35px
+        line-height: 40px
+
+      &__description
+        font-size: 20px
+        line-height: 26px
+
+  .main-circles
+    width: 320px
+    height: 510px
+    margin: 0 auto
+    background-position: 100% top
+
+    &__customers
+      top: 27%
+      left: 37%
+
+      &__number
+        margin-bottom: 60px
+
+    &__projects
+      width: 114px
+      top: 0
+      left: -10px
+
+      &__number
+        margin-bottom: 50px
+        padding-top: 30px
+
+    &__countries
+      width: 99.5px
+      top: -35px
+      right: 10px
+
+      &__number
+        margin-bottom: 40px
+        padding-top: 27px
+
+    &__small-circe
+      width: 27.5px
+      right: 15%
+      bottom: 38%
+      background-size: contain
+
+    span
+      font-size: 25px
+      line-height: 40px
+
+  .projects-circle
+    width: 110.5px
+    top: 61%
+    left: -10px
+
+    &__number
+      margin-bottom: 45px
+      padding-top: 35px
+
+    span
+      font-size: 25px
+      line-height: 40px
+
+  .years-circle
+    top: 68%
+    right: 0
+
+    &__container
+      width: 79.5px
+      margin-left: 25px
+
+    &__number
+      margin-bottom: 28px
+      padding-top: 18px
+
+    p
+      font-size: 16px
+      line-height: 20px
+
+      span
+        font-size: 20px
+        line-height: 26px
+
+@media (max-width: 600px)
+
+  .talk-numbers
+    padding: 50px 0
+
+    &__approach__text
+
+      p:not(:last-child)
+        margin-bottom: 20px
+
+      span
+        font-size: 20px
+        line-height: 26px
+
+    &__links
+      flex-direction: column-reverse
+      margin-top: 10px
+
+@media (max-width: 450px)
+
+  .talk-numbers
+
+    &__wrapper
+      padding: 0 20px
+
+@media (max-width: 400px)
+
+  .talk-numbers
+
+    &__links
+
+      a, button
+        width: 100%
+
+@media (max-width: 370px)
+
+  .talk-numbers
+
+    &__circles
+      width: 100%
+      margin-bottom: 50px
+
+  .main-circles
+    width: 270px
+    height: 270px
+
+    &__customers
+      top: 43%
+      left: 34%
+
+      &__number
+        margin-bottom: 40px
+
+  .projects-circle
+    top: 53%
+
+  .years-circle
+    top: 58%

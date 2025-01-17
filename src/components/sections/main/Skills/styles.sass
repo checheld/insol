@@ -63,7 +63,7 @@
       div
         text-transform: uppercase
         @extend %subtitle-2
-        color: $secondary-accent-10
+        color: $primary-white
 
       p
         @extend %body-smaller
@@ -84,7 +84,8 @@
         margin-bottom: 30px
 
       p
-        @include font(--karla-font, 18, $secondary-accent-10, 400, 25)
+        @extend %body-default
+        color: $primary-white
 
     &__icons
       display: grid
@@ -99,7 +100,7 @@
       div
         @extend %body-smaller
         text-transform: uppercase
-        color: $secondary-accent-10
+        color: $primary-white
 
       svg
         min-height: 40px
@@ -118,7 +119,8 @@
       border: 1px solid rgba(197, 193, 190, 0.5)
 
     h3
-      color: $secondary-accent-10
+      color: $primary-white
 
     p
+      @extend %body-default
       color: $secondary-accent-30

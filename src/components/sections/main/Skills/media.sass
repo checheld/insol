@@ -54,10 +54,91 @@
       &.reduction > div
         max-width: 100px
 
-      div
-        font-size: 20px
-        line-height: 26px
+@container skills (width < 700px)
 
-      p
-        font-size: 14px
-        line-height: 20px
+  .skills
+
+    &__list
+      height: 100%
+      padding: 50px 30px 150px
+      background-size: contain
+
+      &__container
+        height: 100%
+
+      &__wrapper
+        width: 100%
+
+      &__skill
+        position: static
+        padding: 15px 20px
+
+        &:not(:last-child)
+          border-bottom: 1px solid rgba(197, 193, 190, 0.3)
+
+        &.automation, &.sales, &.specialists, &.development, &.income, &.reduction
+          max-width: 100%
+
+          div
+            max-width: 100%
+
+          p
+            max-width: 100%
+
+    &__contact-us
+      top: 43%
+
+    &__technologies
+      padding-top: 160px
+
+      &__icons
+        grid-template-columns: repeat(3, 1fr)
+
+@container skills (width < 540px)
+
+  .skills
+
+    &__contact-us
+      top: 40%
+
+      &__card
+        max-width: 100%
+        margin: 0 30px
+
+    &__technologies__icons
+      grid-template-columns: repeat(2, 1fr)
+
+@container skills (width < 450px)
+
+  .skills
+
+    &__list
+      padding: 50px 20px 150px
+
+    &__technologies__description
+      padding: 0 20px 30px
+
+    &__contact-us__card
+      padding: 50px 30px
+
+      a, button
+        width: 100%
+
+@container skills (width < 375px)
+
+  .skills
+
+    &__technologies
+
+      &__icons
+        gap: 10px
+
+      &__icon
+        width: 100%
+
+    &__contact-us
+      top: 41%
+
+      &__card
+        text-align: center
+        padding: 30px

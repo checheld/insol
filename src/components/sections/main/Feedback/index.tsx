@@ -38,6 +38,7 @@ export default function Feedback() {
           </div>
         </div>
         <em>{feedback[index].text}</em>
+        <p className='feedback__author'>{feedback[index].name}</p>
       </div>
       <Arrows index={index} setIndex={setIndex} length={feedback.length} />
     </section>

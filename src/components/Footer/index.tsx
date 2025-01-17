@@ -38,7 +38,7 @@ export default function Footer() {
             <p>
               Develop amazing digital experiences that create more
               <br />
-              happy in the world.
+              &nbsp; happy in the world.
             </p>
             <hr />
             <div className='footer__links__wrapper'>

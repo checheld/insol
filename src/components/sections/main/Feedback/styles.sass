@@ -11,7 +11,7 @@
   @extend %blur
 
   &__container
-    @include flex(center, 0, row, center)
+    @include flex(center, 10, row, center)
     margin-bottom: 20px
     animation: smoothShow 1s ease-in-out
 
@@ -34,6 +34,13 @@
         @extend %body-smaller
         white-space: pre
         color: rgba(226, 224, 223, 1)
+
+  &__author
+    display: none
+    margin-top: 30px
+    @extend %body-smaller
+    white-space: pre
+    color: rgba(226, 224, 223, 1)
 
   em
     @extend %body-small
