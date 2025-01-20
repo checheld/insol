@@ -41,7 +41,9 @@ export default function Header() {
 
   const handleOpen = () => {
     const menu = document.getElementById('menu')
+    const body = document.getElementsByTagName('body')[0]
     menu!.classList.add('expand')
+    body.style.overflow = 'hidden'
   }
 
   return (

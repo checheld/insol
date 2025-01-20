@@ -5,7 +5,9 @@ import './styles.sass'
 export default function HeaderMenu() {
   const handleClose = () => {
     const menu = document.getElementById('menu')
+    const body = document.getElementsByTagName('body')[0]
     menu!.classList.remove('expand')
+    body.style.overflow = 'auto'
   }
 
   return (
@@ -27,7 +29,7 @@ export default function HeaderMenu() {
         </div>
         <Icons.FeedbackArrow />
         <div className='menu__main__button'>
-          <Link href='#contact-us'>
+          <Link href='#contact-us' onClick={handleClose}>
             <button className='button transparent' children='Hire InSol Group' />
           </Link>
         </div>
