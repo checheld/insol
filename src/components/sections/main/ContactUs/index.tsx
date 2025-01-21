@@ -51,84 +51,86 @@ export default function ContactUs() {
   }
   return (
     <section className='contactUs' id='contact-us'>
-      <h2>Contact Us</h2>
-      <div className='contactUs__container'>
-        <div className='contactUs__form'>
-          <p>
-            Fill in the form below, or contact us directly —&nbsp;
-            <a
-              href='mailto:hello@insolgroup.dev?subject=request for cooperation'
-              className='contactUs__form__email'
-            >
-              hello@insolgroup.dev
-            </a>
-            <br />
-            and we will get back to you as soon as possible.
-          </p>
-          <Input
-            value={name}
-            setValue={setName}
-            placeholder='Name *'
-            maxLength={50}
-            error={errors.name}
-          />
-          <Input
-            value={email}
-            setValue={setEmail}
-            placeholder='Email *'
-            maxLength={50}
-            error={errors.email}
-          />
-          <Input
-            value={aboutProject}
-            setValue={setAboutProject}
-            placeholder='About your project *'
-            maxLength={300}
-            error={errors.aboutProject}
-          />
-          <FilesInput onFilesSelected={setFiles} />
-          <BudgetSelect value={budget} setValue={setBudget} />
-          <span className='contactUs__form__privacy'>
-            We care about your&nbsp;
-            <a href='' target='_blank'>
-              privacy
-            </a>
-            &nbsp;and automatically agree to the following&nbsp;
-            <a href='' target='_blank'>
-              NDA
-            </a>
-            .
-          </span>
-          <details>
-            <summary>
-              <h5>The Next Steps</h5>
-            </summary>
-            <div>
-              {steps.map((el, i) => (
-                <div className='contactUs__steps__step' key={i}>
-                  <span>{i + 1}</span>
-                  {i !== 4 && <hr />}
-                  {i === 3 ? <b>{el}</b> : <p>{el}</p>}
-                </div>
-              ))}
+      <div className='contactUs__wrapper'>
+        <h2>Contact Us</h2>
+        <div className='contactUs__container'>
+          <div className='contactUs__form'>
+            <p>
+              Fill in the form below, or contact us directly —&nbsp;
+              <a
+                href='mailto:hello@insolgroup.dev?subject=request for cooperation'
+                className='contactUs__form__email'
+              >
+                hello@insolgroup.dev
+              </a>
+              <br />
+              and we will get back to you as soon as possible.
+            </p>
+            <Input
+              value={name}
+              setValue={setName}
+              placeholder='Name *'
+              maxLength={50}
+              error={errors.name}
+            />
+            <Input
+              value={email}
+              setValue={setEmail}
+              placeholder='Email *'
+              maxLength={50}
+              error={errors.email}
+            />
+            <Input
+              value={aboutProject}
+              setValue={setAboutProject}
+              placeholder='About your project *'
+              maxLength={300}
+              error={errors.aboutProject}
+            />
+            <FilesInput onFilesSelected={setFiles} />
+            <BudgetSelect value={budget} setValue={setBudget} />
+            <span className='contactUs__form__privacy'>
+              We care about your&nbsp;
+              <a href='' target='_blank'>
+                privacy
+              </a>
+              &nbsp;and automatically agree to the following&nbsp;
+              <a href='' target='_blank'>
+                NDA
+              </a>
+              .
+            </span>
+            <details>
+              <summary>
+                <h5>The Next Steps</h5>
+              </summary>
+              <div>
+                {steps.map((el, i) => (
+                  <div className='contactUs__steps__step' key={i}>
+                    <span>{i + 1}</span>
+                    {i !== 4 && <hr />}
+                    {i === 3 ? <b>{el}</b> : <p>{el}</p>}
+                  </div>
+                ))}
+              </div>
+            </details>
+            <div className='contactUs__form__button'>
+              <button className='button terracotta' onClick={handleSubmit}>
+                <span>contact us</span>
+                <Icons.Arrow />
+              </button>
             </div>
-          </details>
-          <div className='contactUs__form__button'>
-            <button className='button terracotta' onClick={handleSubmit}>
-              <span>contact us</span>
-              <Icons.Arrow />
-            </button>
           </div>
-        </div>
-        <div className='contactUs__steps'>
-          <h5>The Next Steps</h5>
-          {steps.map((el, i) => (
-            <div className='contactUs__steps__step' key={i}>
-              <span>{i + 1}</span>
-              {i !== 4 && <hr />}
-              {i === 3 ? <b>{el}</b> : <p>{el}</p>}
-            </div>
-          ))}
+          <div className='contactUs__steps'>
+            <h5>The Next Steps</h5>
+            {steps.map((el, i) => (
+              <div className='contactUs__steps__step' key={i}>
+                <span>{i + 1}</span>
+                {i !== 4 && <hr />}
+                {i === 3 ? <b>{el}</b> : <p>{el}</p>}
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

@@ -1,37 +1,17 @@
 'use client'
 
-import { useEffect } from 'react'
 import Link from 'next/link'
 import MainCircles from './components/MainCircles'
 import ProjectsCircle from './components/ProjectsCircle'
 import YearsCircle from './components/YearsCircle'
 import Download from '@/components/Download'
+import useChangeNumbers from '@/common/hooks/useChangeNumbers'
 import Icons from '@/common/icons'
 import './styles.sass'
 import './media.sass'
 
 export default function TalkNumbers() {
-  useEffect(() => {
-    const container = document.querySelector('.talk-numbers')
-    const changedNumbers = document.querySelectorAll('.changed-numbers')
-    if (container && changedNumbers) {
-      const containerTop = container.getBoundingClientRect().top
-      window.addEventListener('scroll', function onScroll() {
-        if (window.pageYOffset > containerTop - window.innerHeight / 2) {
-          this.removeEventListener('scroll', onScroll)
-          changedNumbers.forEach(number => {
-            const speed = Number((number as HTMLElement).dataset.speed)
-            const interval = setInterval(function () {
-              let start = Number(number.innerHTML)
-              number.innerHTML = String(++start)
-              const end = Number((number as HTMLElement).dataset.end)
-              if (start == end) clearInterval(interval)
-            }, speed)
-          })
-        }
-      })
-    }
-  }, [])
+  useChangeNumbers('.talk-numbers', '.changed-numbers')
 
   return (
     <section className='talk-numbers'>

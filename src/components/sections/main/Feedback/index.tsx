@@ -28,19 +28,21 @@ export default function Feedback() {
 
   return (
     <section className='feedback'>
-      <h2>Feedback From Our Clients</h2>
-      <hr />
-      <div className='feedback__container' key={index}>
-        <div className='feedback__quote'>
-          <div className='feedback__quote__wrapper'>
-            <blockquote>{`“ ${feedback[index].quote} ” —`}</blockquote>
-            <p>{feedback[index].name}</p>
+      <div className='feedback__wrapper'>
+        <h2>Feedback From Our Clients</h2>
+        <hr />
+        <div className='feedback__container' key={index}>
+          <div className='feedback__quote'>
+            <div className='feedback__quote__wrapper'>
+              <blockquote>{`“ ${feedback[index].quote} ” —`}</blockquote>
+              <p>{feedback[index].name}</p>
+            </div>
           </div>
+          <em>{feedback[index].text}</em>
+          <p className='feedback__author'>{feedback[index].name}</p>
         </div>
-        <em>{feedback[index].text}</em>
-        <p className='feedback__author'>{feedback[index].name}</p>
+        <Arrows index={index} setIndex={setIndex} length={feedback.length} />
       </div>
-      <Arrows index={index} setIndex={setIndex} length={feedback.length} />
     </section>
   )
 }

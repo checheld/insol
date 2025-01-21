@@ -1,0 +1,67 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+.values
+  background: rgba(40, 37, 35, 1)
+
+  &__wrapper
+    width: 1190px
+    margin: 0 auto
+
+  &__founder
+    @include flex(center, 130, row, center)
+    padding: 70px 0
+
+    &__text
+      width: 470px
+      @include flex(flex-start, 30, column, center)
+
+      blockquote
+        @extend %subtitle-1
+        text-transform: uppercase
+        color: $primary-white
+
+      em
+        @extend %body-small
+        color: rgba(226, 224, 223, 1)
+
+      p
+        @extend %body-smaller
+        color: rgba(226, 224, 223, 1)
+
+    img
+      padding: 10px
+      border: 1px solid $secondary-accent
+      border-radius: 50%
+
+  &__container
+    display: grid
+    grid-template-columns: repeat(3, 1fr)
+    gap: 30px
+    padding: 70px 0
+
+    &__item
+      width: 367px
+      @include flex(flex-start, 20, column, center)
+
+      h3
+        color: $primary-white
+
+      h6
+        @extend %subtitle-1
+        text-transform: uppercase
+        color: $primary-white
+
+      span
+        @extend %subtitle-1
+        text-transform: uppercase
+        color: $secondary-accent
+
+      p
+        @extend %body-default
+        color: rgba(226, 224, 223, 1)
+
+  hr
+    width: 94px
+    border: 2px solid $secondary-accent

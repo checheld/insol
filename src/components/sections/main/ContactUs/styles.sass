@@ -5,7 +5,11 @@
 .contactUs
   position: relative
   z-index: 1
-  padding: 70px 135px
+  padding: 70px 0
+
+  &__wrapper
+    width: 1190px
+    margin: 0 auto
 
   &__container
     @include flex(flex-start, 0, row, space-between)
@@ -55,7 +59,7 @@
     padding: 30px
     background-color: rgba(189, 188, 188, 0.11)
     backdrop-filter: blur(50px)
-    border: 1px solid rgba(113, 109, 105, 1)
+    border: 1px solid $secondary-white
 
     &__step
       position: relative

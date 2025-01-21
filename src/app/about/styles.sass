@@ -1,0 +1,107 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+.about
+
+  &__info
+    @include flex(center, 130, row, center)
+    margin: 0 auto
+    padding: 180px 0 70px
+    @include bg-image($bi: url('/images/about_banner_desktop.jpg'))
+
+    &__text
+      max-width: 480px
+
+      &__name
+        color: $secondary-accent
+
+      h1
+        text-transform: uppercase
+
+        &:first-child
+          color: $primary-white
+
+      hr
+        width: 94px
+        margin: 60px 0 50px 0
+        border: 2px solid $secondary-accent
+
+      p, b
+        @extend %body-default
+
+      p
+        color: rgba(226, 224, 223, 1)
+
+      b
+        font-weight: 700
+
+  &__cto
+    @include flex(flex-start, 130, row, center)
+    padding: 70px 0
+    background-color: $secondary-accent
+
+    &__title
+      @extend %subtitle-1
+      text-transform: uppercase
+      color: $primary-white
+
+    p
+      max-width: 670px
+      @extend %body-default
+      color: $primary-white
+
+  &__advantages
+    @include flex(center, 30, row, center)
+    padding: 70px 0
+    background-color: $secondary-accent
+
+    &__left
+      width: 470px
+
+      p
+        margin-bottom: 50px
+
+    &__right
+      width: 670px
+
+      &__text
+        @include flex(flex-start, 20, column, center)
+
+      ul
+        margin-left: 30px
+
+      img
+        margin-bottom: 50px
+
+    h3
+      color: $primary-white
+
+    p, li
+      @extend %body-default
+      color: $primary-white
+
+  &__awards
+    position: relative
+    @include flex(center, 145, row, center)
+    z-index: 100
+    padding: 70px 0
+    border-top: 1px solid rgba(197, 193, 190, 0.5)
+    border-bottom: 1px solid rgba(197, 193, 190, 0.5)
+    background-color: rgba(189, 188, 188, 0.11)
+    backdrop-filter: blur(50px)
+
+    &__text > p
+      width: 370px
+      margin-top: 30px
+      @extend %body-default
+      color: rgba(226, 224, 223, 1)
+
+    &__icons
+      display: grid
+      grid-template-columns: repeat(3, 1fr)
+      gap: 37px 131px
+
+      div
+        width: 136px
+        text-align: center

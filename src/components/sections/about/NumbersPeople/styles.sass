@@ -1,0 +1,94 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+.numbers-people
+  margin: 0 auto
+  padding: 70px 0
+  @include bg-image($bi: url('/images/about_gradient_bg_desktop.jpg'))
+
+  &__wrapper
+    width: 1190px
+    margin: 0 auto
+
+  &__numbers
+    @include flex(flex-start, 20, row, center)
+
+    &__item
+      height: 188px
+      @include flex(flex-start, 20, row, center)
+      text-align: center
+
+      &__container
+        min-width: 121px
+
+      &__number
+        @include fontForTitles(--fjalla-font, 70, 400, 80)
+        color: $secondary-accent
+
+      &__plus
+        @include fontForTitles(--fjalla-font, 50, 400, 80)
+        color: $secondary-accent
+
+      p
+        @extend %subtitle-2
+        text-transform: uppercase
+        white-space: pre
+        color: $primary-white
+
+      hr
+        width: 50px
+        transform: rotate(90deg)
+        margin-top: 75px
+        border: 1px solid $secondary-grey
+
+      &:last-child > hr
+        display: none
+
+  &__people
+
+    &__container
+      @include flex(center, 24, row, space-between)
+
+    &__item
+      @include flex(center, 15, column, center)
+      text-align: center
+
+      &__name
+        @extend %body-default
+        color: $primary-white
+
+      &__position
+        @extend %body-small
+        color: $secondary-white
+
+      &__links
+        @include flex(center, 10, row, center)
+
+        a
+          width: 24px
+          height: 24px
+          @include flex(center, 0, row, center)
+          border: 1px solid $secondary-white
+          border-radius: 50%
+          cursor: pointer
+          transition: 0.3s all
+
+          &:hover
+            scale: 1.1
+
+          &:active
+            scale: 0.9
+
+      img
+        padding: 10px
+        border: 1px solid $secondary-accent
+        border-radius: 50%
+
+    h2
+      margin-bottom: 40px
+
+  &__bottom-line
+    width: 94px
+    margin: 70px 0
+    border: 2px solid $secondary-accent
