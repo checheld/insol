@@ -2,7 +2,6 @@ import { useEffect } from 'react'
 
 const useChangeNumbers = (containerName: string, numbers: string) => {
   useEffect(() => {
-    console.log(111)
     const container = document.querySelector(containerName)
     const changedNumbers = document.querySelectorAll(numbers)
     if (container && changedNumbers) {
