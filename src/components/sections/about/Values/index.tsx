@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import './styles.sass'
 import Icons from '@/common/icons'
-// import './media.sass'
+import './media.sass'
 
 const items = [
   {

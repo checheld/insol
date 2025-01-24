@@ -1,0 +1,117 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+@media (max-width: 1230px)
+
+  .numbers-people
+    padding: 70px 30px
+    background-size: auto
+
+    &__wrapper
+      width: 100%
+
+    &__people__container
+      flex-wrap: wrap
+
+@media (max-width: 1100px)
+
+  .numbers-people
+
+    &__numbers
+      gap: 0
+
+      &__item
+        height: 100%
+        gap: 0
+
+        &__number
+          display: inline-block
+          margin-bottom: 20px
+          font-size: 44px
+          line-height: 52px
+
+        &__plus
+          font-size: 36px
+          line-height: 52px
+
+        p
+          font-size: 20px
+          line-height: 26px
+
+        hr
+          margin-top: 26px
+
+@media (max-width: 975px)
+
+  .numbers-people
+
+    &__numbers__item
+      max-width: 160px
+
+      &__container
+        min-width: 90px
+
+    &__people__container
+      justify-content: center
+
+@media (max-width: 710px)
+
+  .numbers-people__numbers
+    max-width: 650px
+    flex-wrap: wrap
+    gap: 30px 20px
+    margin: 0 auto
+
+    &__item
+      width: 150px
+
+    hr
+      display: none
+
+@media (max-width: 550px)
+
+  .numbers-people
+    @include bg-image($bi: url('/images/about_gradient_bg_tablet.jpg'))
+
+    &__people
+
+      &__container
+        gap: 5px
+
+      &__item > img
+        width: 150px
+        height: 150px
+        padding: 8px
+
+@media (max-width: 400px)
+
+  .numbers-people
+    padding: 50px 20px
+    @include bg-image($bi: url('/images/about_gradient_bg_mobile.jpg'))
+
+    &__numbers
+      width: 240px
+      max-width: 100%
+      flex-direction: column
+
+      &__item
+        width: 240px
+        max-width: 100%
+
+        &__container
+          min-width: 100%
+          @include flex(center, 10, row, flex-start)
+
+          p
+            width: 146.23px
+            text-align: left
+            margin-left: auto
+            padding-bottom: 20px
+
+        &:not(:last-child)
+          p
+            border-bottom: 1px solid $secondary-grey
+
+    &__bottom-line
+      margin: 50px 0

@@ -22,10 +22,18 @@ export default function HeaderMenu() {
       </div>
       <div className='menu__main'>
         <div className='menu__main__links'>
-          <Link href='/'>Home</Link>
-          <Link href='/about'>About</Link>
-          <Link href='/services'>Services</Link>
-          <Link href='/cases'>Cases</Link>
+          <Link href='/' onClick={handleClose}>
+            Home
+          </Link>
+          <Link href='/about' onClick={handleClose}>
+            About
+          </Link>
+          <Link href='/services' onClick={handleClose}>
+            Services
+          </Link>
+          <Link href='/cases' onClick={handleClose}>
+            Cases
+          </Link>
         </div>
         <Icons.FeedbackArrow />
         <div className='menu__main__button'>

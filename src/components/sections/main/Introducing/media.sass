@@ -31,6 +31,7 @@
 
   .introducing
     padding: 90px 30px 40px
+    @include bg-image($bi: url('/images/home_banner_circles_tablet.png'))
 
 @container introducing (width < 600px)
 
@@ -89,6 +90,7 @@
 @media (max-width: 390px)
 
   .introducing
+    @include bg-image($bi: url('/images/home_banner_circles_mobile.png'))
 
     &__container
 

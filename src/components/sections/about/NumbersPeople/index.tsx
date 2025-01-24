@@ -4,7 +4,7 @@ import Image from 'next/image'
 import useChangeNumbers from '@/common/hooks/useChangeNumbers'
 import Icons from '@/common/icons'
 import './styles.sass'
-// import './media.sass'
+import './media.sass'
 
 const numbers = [
   {
@@ -86,14 +86,16 @@ export default function NumbersPeople() {
           {numbers.map((el, i) => (
             <div className='numbers-people__numbers__item' key={i}>
               <div className='numbers-people__numbers__item__container'>
-                <span
-                  className='numbers-people__numbers__item__number'
-                  data-end={el.number}
-                  data-speed={el.speed}
-                >
-                  0
-                </span>
-                {el.isPlus && <span className='numbers-people__numbers__item__plus'>+</span>}
+                <div>
+                  <span
+                    className='numbers-people__numbers__item__number'
+                    data-end={el.number}
+                    data-speed={el.speed}
+                  >
+                    0
+                  </span>
+                  {el.isPlus && <span className='numbers-people__numbers__item__plus'>+</span>}
+                </div>
                 <p>{el.text}</p>
               </div>
               <hr />
