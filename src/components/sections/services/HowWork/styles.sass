@@ -1,0 +1,97 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+.how-work
+  width: 1260px
+  margin: 0px auto
+  padding: 70px 0
+
+  &__container
+
+    &__first
+      @include flex(center, 50, row, flex-start)
+
+    &__sec
+      @include flex(center, 50, row, flex-end)
+      padding-right: 91px
+
+    &__line
+      position: relative
+      height: 132px
+
+      &__image
+        height: 100%
+        @include bg-image($bi: url('/images/work_line_desktop.png'), $bs: contain)
+
+      &__numbers
+        position: absolute
+        top: 35%
+        @include flex(center, 180, row, space-between)
+
+        &__wrapper
+          position: relative
+
+        & > div:nth-child(odd)
+
+          .pointer
+            bottom: 62px
+            left: -3px
+
+            &__dot
+              top: -1.7px
+              left: -3px
+
+        & > div:nth-child(even)
+
+          .pointer
+            top: 62px
+            left: -3px
+
+            &__dot
+              bottom: -1.7px
+              right: -2px
+
+      &__number
+        width: 40px
+        height: 40px
+        text-align: center
+        padding-top: 8px
+        @include font(--karla-font, 16, $primary-white, 700, 18)
+        @extend %blur
+        border: 3px solid rgba(155, 68, 4, 1)
+        border-radius: 50%
+
+      &__pointer
+        position: absolute
+        transform: rotate(90deg)
+
+        &__dot
+          position: absolute
+          width: 5px
+          height: 5px
+          background-color: $secondary-white
+          border-radius: 50%
+
+        hr
+          width: 46px
+          border: 1px solid $secondary-white
+
+  &__item
+    width: 300px
+    height: 175px
+    padding: 20px
+    background: linear-gradient(251.21deg, rgba(189, 188, 188, 0.0121) 0%, rgba(189, 188, 188, 0.11) 87.36%, rgba(87, 87, 87, 0.11) 100%)
+    backdrop-filter: blur(50px)
+    border: 1px solid $secondary-white
+
+    h5
+      margin-bottom: 10px
+      color: $primary-white
+
+    p
+      @extend %body-small
+      color: rgba(226, 224, 223, 1)
+
+  h2
+    margin-bottom: 75px

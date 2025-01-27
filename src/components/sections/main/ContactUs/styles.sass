@@ -57,8 +57,7 @@
     max-width: 370px
     @include flex(flex-start, 25, column, center)
     padding: 30px
-    background-color: rgba(189, 188, 188, 0.11)
-    backdrop-filter: blur(50px)
+    @extend %blur
     border: 1px solid $secondary-white
 
     &__step

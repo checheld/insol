@@ -1,75 +1,7 @@
 import Link from 'next/link'
-import Icons from '@/common/icons'
+import data from '@/common/data'
 import './styles.sass'
 import './media.sass'
-
-const technologies = [
-  {
-    icon: <Icons.aws />,
-    name: 'aws'
-  },
-  {
-    icon: <Icons.azure />,
-    name: 'azure'
-  },
-  {
-    icon: <Icons.net />,
-    name: '.net'
-  },
-  {
-    icon: <Icons.nodejs />,
-    name: 'node.js'
-  },
-  {
-    icon: <Icons.react />,
-    name: 'react.js'
-  },
-  {
-    icon: <Icons.angular />,
-    name: 'angular'
-  },
-  {
-    icon: <Icons.msSQL />,
-    name: 'ms sql'
-  },
-  {
-    icon: <Icons.postgresql />,
-    name: 'postgresql'
-  }
-]
-
-const skills = [
-  {
-    title: 'automation',
-    description: 'of client business processes',
-    identifier: 'automation'
-  },
-  {
-    title: 'increase in income',
-    description: 'development with a minimum budget and high efficiency',
-    identifier: 'income'
-  },
-  {
-    title: 'app sales',
-    description: 'reputation application',
-    identifier: 'sales'
-  },
-  {
-    title: 'unique specialists',
-    description: 'tailored to client requests',
-    identifier: 'specialists'
-  },
-  {
-    title: 'reduction of budget and time',
-    description: 'for in-house search',
-    identifier: 'reduction'
-  },
-  {
-    title: 'development delegation',
-    description: 'to the IT team',
-    identifier: 'development'
-  }
-]
 
 export default function Skills() {
   return (
@@ -78,7 +10,7 @@ export default function Skills() {
         <div className='skills__list__wrapper'>
           <h2>customer needs we solve</h2>
           <div className='skills__list__container'>
-            {skills.map((el, i) => (
+            {data.skills.map((el, i) => (
               <div className={`skills__list__skill ${el.identifier}`} key={i}>
                 <div>{el.title}</div>
                 <p>{el.description}</p>
@@ -96,7 +28,7 @@ export default function Skills() {
           </p>
         </div>
         <div className='skills__technologies__icons'>
-          {technologies.map((el, i) => (
+          {data.technologies.map((el, i) => (
             <div className='skills__technologies__icon' key={i}>
               {el.icon}
               <div>{el.name}</div>

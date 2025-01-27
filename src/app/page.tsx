@@ -7,7 +7,7 @@ import Skills from '@/components/sections/main/Skills'
 import './styles/styles.sass'
 import './styles/media.sass'
 
-export default function Home() {
+export default function HomePage() {
   return (
     <main className='main'>
       <Introducing />

@@ -1,0 +1,89 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+.service
+
+  &__top-banner
+    @include bg-image($bi: url('/images/service_banner_desktop.jpg'))
+
+    &__title
+      position: relative
+      width: 50%
+      margin-left: auto
+      padding: 200px 0 160px
+      @extend %blur
+
+      h1
+        width: fit-content
+        margin: 0 auto
+        text-transform: uppercase
+        color: $primary-white
+
+        span
+          color: $secondary-accent
+
+      svg
+        position: absolute
+        right: 31%
+        bottom: 10%
+
+  &__industries
+    padding: 70px 0
+    background-color: $body-bg
+
+    &__wrapper
+      width: 1190px
+      margin: 0 auto
+
+    &__list
+
+    &__element
+      @include flex(flex-start, 30, row, flex-start)
+      padding: 30px 70px
+
+      h4
+        width: 400px
+        color: $primary-white
+
+      p
+        @extend %body-small
+        color: $primary-white
+
+      &:not(:last-child)
+        border-bottom: 1px solid $secondary-white
+
+    h2
+      margin-bottom: 50px
+
+  &__technologies
+    padding: 70px 0
+    background-color: $secondary-accent
+
+    &__wrapper
+      width: 1190px
+      margin: 0 auto
+
+    &__list
+      display: grid
+      grid-template-columns: repeat(6, 1fr)
+      gap: 30px
+
+    &__item
+      width: 170px
+      height: 90px
+      @include flex(center, 0, column, space-between)
+
+      div
+        text-transform: uppercase
+        @extend %body-smaller
+        color: $primary-white
+
+      svg
+        min-height: 50px
+
+    h2
+      margin-bottom: 30px
+
+  &__container
+    background-color: $body-bg

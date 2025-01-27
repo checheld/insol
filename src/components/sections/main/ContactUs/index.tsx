@@ -5,17 +5,10 @@ import Input from '@/components/Input'
 import BudgetSelect from './Budget'
 import FilesInput from '@/components/FilesInput'
 import { validateEmail, validateField } from '@/common/validation'
+import data from '@/common/data'
 import Icons from '@/common/icons'
 import './styles.sass'
 import './media.sass'
-
-const steps = [
-  'We’ll review your requiry.',
-  'If additional information is needed, we’ll reach out via email.',
-  'Once we have enough details, we’ll schedule an introductory call.',
-  'After filling you will receive a bonus from us!',
-  'We will contact you as soon as possible to schedule a call.'
-]
 
 interface IErrors {
   name?: string
@@ -105,7 +98,7 @@ export default function ContactUs() {
                 <h5>The Next Steps</h5>
               </summary>
               <div>
-                {steps.map((el, i) => (
+                {data.steps.map((el, i) => (
                   <div className='contactUs__steps__step' key={i}>
                     <span>{i + 1}</span>
                     {i !== 4 && <hr />}
@@ -123,7 +116,7 @@ export default function ContactUs() {
           </div>
           <div className='contactUs__steps'>
             <h5>The Next Steps</h5>
-            {steps.map((el, i) => (
+            {data.steps.map((el, i) => (
               <div className='contactUs__steps__step' key={i}>
                 <span>{i + 1}</span>
                 {i !== 4 && <hr />}

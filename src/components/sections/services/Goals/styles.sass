@@ -1,0 +1,34 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+.goals
+  padding: 70px 0
+  background-color: $secondary-accent
+
+  &__wrapper
+    width: 1190px
+    @include flex(flex-start, 80, row, center)
+    margin: 0 auto
+
+    p
+      max-width: 570px
+      @extend %body-default
+      color: $primary-white
+
+      &:first-child
+        margin-bottom: 25px
+      b
+        @include fontForTitles(--karla-font, 18, 700, 25)
+
+    ul
+      @include flex(flex-start, 27, column, center)
+
+      li
+        list-style: none
+
+        span
+          margin-left: 15px
+          text-transform: uppercase
+          @extend %subtitle-2
+          color: $primary-white
