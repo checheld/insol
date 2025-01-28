@@ -1,0 +1,147 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+@media (max-width: 1300px)
+
+  .how-work
+    width: 100%
+    padding: 70px 30px 0
+
+    &__container
+      width: 684px
+      @include flex(flex-start, 0, row, center)
+      margin: 0 auto
+
+      &__first
+        flex-direction: column
+        gap: 20px
+
+      &__sec
+        flex-direction: column
+        gap: 20px
+        padding-top: 93px
+        padding-right: 0
+
+      &__line
+        height: 751px
+
+        &__image
+          width: 84px
+          background-image: url('/images/work_line_tablet.png')
+
+        &__numbers
+          top: 73px
+          left: 22px
+          flex-direction: column
+          gap: 53px
+
+          &__wrapper
+
+          & > div:nth-child(odd)
+
+            .pointer
+              bottom: 20px
+              left: -22px
+
+          & > div:nth-child(even)
+
+            .pointer
+              top: 20px
+              left: 39px
+
+        &__pointer
+          transform: none
+
+          hr
+            width: 23px
+
+    h2
+      margin-bottom: 50px
+
+@media (max-width: 900px)
+
+  .how-work
+
+    h2
+      margin-bottom: 30px
+
+@media (max-width: 740px)
+
+  .how-work
+
+    &__container
+      width: 100%
+
+      &__first
+        display: none
+
+      &__sec
+        gap: 10px
+        padding-top: 0
+
+      &__line
+        height: 970px
+
+        &__image
+          background-image: url('/images/work_line_mobile.png')
+
+        &__numbers
+          gap: 108px
+          top: 55px
+
+          & > div:nth-child(odd)
+
+            .pointer
+              top: 20px
+              left: 39px
+
+              &__dot
+                top: -1.7px
+                left: 20px
+
+    &__item
+      width: 272px
+      height: 100%
+
+      h5
+        font-size: 14px
+        line-height: 16px
+
+      p
+        font-size: 14px
+        line-height: 18px
+
+@media (max-width: 470px)
+
+  .how-work
+    padding: 50px 20px 0
+
+    &__container__line
+
+      &__image
+        width: 53px
+        background-position: left
+
+      &__numbers
+        left: -9px
+
+@media (max-width: 360px)
+
+  .how-work
+    position: relative
+
+    &__container
+
+      &__line
+        display: none
+
+      &__sec
+        gap: 20px
+
+  .number-mobile
+    display: block
+    position: absolute
+    top: -15px
+    right: -15px
+    background: $body-bg

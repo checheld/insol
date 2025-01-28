@@ -1,0 +1,35 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+@media (max-width: 1250px)
+
+  .goals
+    padding: 70px 30px
+
+    &__wrapper
+      width: 100%
+      justify-content: space-between
+      gap: 35px
+
+@media (max-width: 805px)
+
+  .goals__wrapper > div
+    max-width: 332px
+
+@media (max-width: 700px)
+
+  .goals__wrapper
+    flex-direction: column
+
+    div
+      max-width: 100%
+
+    ul
+      max-width: 300px
+      margin: 0 auto
+
+@media (max-width: 470px)
+
+  .goals
+    padding: 50px 20px

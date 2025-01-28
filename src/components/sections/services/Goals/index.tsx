@@ -1,7 +1,7 @@
 import data from '@/common/data'
 import Icons from '@/common/icons'
 import './styles.sass'
-// import './media.sass'
+import './media.sass'
 
 export default function Goals() {
   return (

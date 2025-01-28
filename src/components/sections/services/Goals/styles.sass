@@ -25,10 +25,13 @@
       @include flex(flex-start, 27, column, center)
 
       li
+        @include flex(flex-start, 15, row, center)
         list-style: none
 
         span
-          margin-left: 15px
           text-transform: uppercase
           @extend %subtitle-2
           color: $primary-white
+
+        svg
+          min-width: 18px

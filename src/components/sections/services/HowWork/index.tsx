@@ -1,15 +1,20 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import data from '@/common/data'
 import './styles.sass'
-// import './media.sass'
+import './media.sass'
 
 export default function HowWork() {
   const array = data.howWeWork
   const numbers = [1, 2, 3, 4, 5, 6]
-  const [firstArr, setFirstArr] = useState(array.slice(0, 3))
+  const isMobile = useMemo(() => window.outerWidth < 740, [])
+  const [firstArr] = useState(array.slice(0, 3))
   const [secArr, setSecArr] = useState(array.slice(3, 6))
+
+  useEffect(() => {
+    isMobile && setSecArr(array)
+  }, [array, isMobile])
 
   return (
     <section className='how-work'>
@@ -42,6 +47,7 @@ export default function HowWork() {
             <div className='how-work__item' key={i}>
               <h5>{el.title}</h5>
               <p>{el.description}</p>
+              <div className='how-work__container__line__number number-mobile'>{i + 1}</div>
             </div>
           ))}
         </div>

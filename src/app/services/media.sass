@@ -1,0 +1,120 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+@container service-page (width < 1250px)
+
+  .service
+
+    &__industries
+      padding: 70px 30px
+
+      &__element
+        gap: 50px
+
+        h4
+          width: 250px
+
+      &__wrapper
+        width: 100%
+
+    &__technologies
+      padding: 70px 30px
+
+      &__wrapper
+        width: 100%
+
+      &__list
+        grid-template-columns: repeat(4, 1fr)
+        align-items: center
+
+      &__item
+        width: 100%
+
+@container service-page (width < 1000px)
+
+  .service
+
+    &__top-banner
+      height: 730px
+      @include flex(center, 0, column, flex-end)
+      background-image: url('/images/service_banner_tablet.jpg')
+
+      &__title
+        width: 100%
+        height: fit-content
+        padding: 40px 50px
+
+        h1
+          margin: 0
+
+        svg
+          right: 15%
+          bottom: 36%
+
+@container service-page (width < 900px)
+
+  .service
+
+    &__industries
+
+      &__element
+        padding: 15px 40px
+        gap: 30px
+
+        h4
+          width: 100%
+          max-width: 250px
+
+      h2
+        margin-bottom: 30px
+
+@container service-page (width < 630px)
+
+  .service
+
+    &__industries__element
+      flex-direction: column
+      gap: 10px
+
+@container service-page (width < 470px)
+
+  .service
+
+    &__top-banner
+      height: 490px
+      background-image: url('/images/service_banner_bg_mobile.jpg')
+
+      &__title
+        padding: 25px 30px
+
+        svg
+          width: 41px
+          height: 45px
+          right: 32px
+
+    &__industries
+      padding: 50px 20px
+
+      &__wrapper > h2
+        margin-bottom: 20px
+
+      &__element
+        padding: 15px 20px
+
+    &__technologies
+      padding: 50px 20px
+
+      &__list
+        grid-template-columns: repeat(3, 1fr)
+        gap: 10px
+
+@container service-page (width < 360px)
+
+  .service
+
+    &__top-banner__title > svg
+      top: 10px
+
+    &__technologies__list
+      grid-template-columns: repeat(2, 1fr)

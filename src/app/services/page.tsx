@@ -5,7 +5,7 @@ import ContactUs from '@/components/sections/main/ContactUs'
 import data from '@/common/data'
 import Icons from '@/common/icons'
 import './styles.sass'
-// import './media.sass'
+import './media.sass'
 
 export default function ServicesPage() {
   return (
