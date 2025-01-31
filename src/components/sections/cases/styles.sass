@@ -1,0 +1,94 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+.carousel
+  position: relative
+  width: 1190px
+  margin: 0 auto
+  padding: 70px 0
+
+  &__container
+    @include flex(flex-end, 90, row, center)
+
+  &__card
+    @include flex(flex-start, 30, column, center)
+    z-index: 100
+    padding: 70px
+    background: rgba(155, 68, 4, 0.7)
+    backdrop-filter: blur(30px)
+    animation: expandUp 1s ease-in-out
+
+    &__info
+      @include flex(flex-start, 20, column, center)
+
+      &__item
+        @include flex(center, 25, row, center)
+
+        &__title
+          @extend %body-default
+          color: $primary-white
+
+        &__text
+          @include fontForTitles(--karla-font, 18, 700, 25)
+          color: $primary-white
+
+        &.year > hr
+          width: 142px
+
+        &.type > hr
+          width: 81px
+
+        hr
+          border: 0.5px dashed $secondary-grey
+
+    &__tags
+      @include flex(flex-start, 5, row, center)
+
+      span
+        padding: 4px 12px
+        @extend %body-smaller
+        color: $primary-white
+        background: rgba(197, 193, 190, 0.1)
+        border: 1px solid rgba(197, 193, 190, 1)
+        border-radius: 30px
+
+    &__button
+      width: 100%
+
+      button
+        margin-left: auto
+
+    h3
+      color: $primary-white
+
+    p
+      @extend %body-default
+      color: $primary-white
+
+  h2
+    margin-bottom: 50px
+
+  img
+    position: absolute
+    top: 70px
+    right: -134px
+    animation: expandLeft 2s ease-in-out
+
+@keyframes expandLeft
+  from
+    opacity: 0
+    transform: translateX(100px)
+
+  to
+    opacity: 1
+    transform: translateX(0)
+
+@keyframes expandUp
+  from
+    opacity: 0
+    transform: translateY(100px)
+
+  to
+    opacity: 1
+    transform: translateY(0)

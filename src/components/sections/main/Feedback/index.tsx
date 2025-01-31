@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import Arrows from './Arrows'
+import Arrows from '../../../Arrows'
 import data from '@/common/data'
 import './styles.sass'
 import './media.sass'

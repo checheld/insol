@@ -1,0 +1,120 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+.case
+  position: relative
+
+  &__top-banner
+    height: 550px
+    @include bg-image($bi: url('/images/case_desktop.png'))
+
+  &__container
+    padding: 297px 50px 0
+    background-color: $body-bg
+
+  &__card
+    position: absolute
+    width: 100%
+    top: 300px
+
+    &__wrapper
+      width: 1170px
+      @include flex(flex-start, 30, column, center)
+      margin: 0 auto
+      padding: 70px
+      background-color: $secondary-accent
+      backdrop-filter: blur(30px)
+
+    &__title
+      width: 100%
+      @include flex(flex-start, 30, row, space-between)
+
+      h1
+        text-transform: uppercase
+        color: $primary-white
+
+      div
+        max-width: 270px
+        justify-content: flex-end
+        flex-wrap: wrap
+
+    &__problem
+
+      h2
+        margin-bottom: 20px
+
+      span
+        @extend %body-default
+        color: $primary-white
+
+      b
+        @include fontForTitles(--karla-font, 18, 700, 25)
+        color: $primary-white
+
+  &__info
+    margin: 0 auto
+    @include flex(flex-start, 175, row, center)
+
+    &__numbers
+      @include flex(flex-start, 50, column, center)
+
+    &__number
+      @include flex(center, 20, row, flex-start)
+
+      div
+        width: 145px
+        height: 145px
+        @include flex(center, 0, column, center)
+        text-align: center
+        white-space: pre
+        @extend %subtitle-2
+        color: $primary-white
+        @include bg-image($bi: url('/images/case-circle.png'))
+
+        span
+          @include fontForTitles(--fjalla-font, 12, 400, 20)
+
+      span
+        @extend %body-default
+        color: $primary-white
+
+    &__quote
+      width: 300px
+      padding-top: 240px
+
+      blockquote
+        margin-bottom: 20px
+        @extend %subtitle-1
+        color: $primary-white
+
+      p
+        @extend %body-smaller
+        color: $primary-grey
+
+    &__offer
+      max-width: 470px
+
+      h3
+        color: $primary-white
+
+      p, em
+        @extend %body-default
+        color: $primary-white
+
+      hr
+        width: 94px
+        margin: 30px 0
+        border: 2px solid $secondary-accent
+
+      svg
+        height: 50px
+        margin: 70px 0
+        transform: rotate(90deg)
+
+  &__button
+    width: 100%
+    margin-top: 70px
+
+    button
+      margin: 0 auto

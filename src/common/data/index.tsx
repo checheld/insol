@@ -383,6 +383,103 @@ const howWeWork = [
   }
 ]
 
+const projects = [
+  {
+    name: 'Car Rental',
+    year: '2022 - current',
+    type: 'Car rental booking app',
+    description:
+      'The project is the largest peer-to-peer marketplace where you can rent the van you picked online. It was necessary to automate online booking processes, schedules and adjust the system to different time zones.',
+    problem:
+      'The project is the largest peer-to-peer marketplace where you can rent the van you picked online. Before us, the project consisted of a start page on WordPress, where most of the processes were performed manually by the client. It was necessary',
+    problemStrong:
+      ' to automate online booking processes, schedules and adjust the system to different time zones.',
+    tags: ['Mobile Development', 'Car Rental', 'Business Analitics'],
+    image: '/images/cases.png',
+    case: {
+      numbers: [
+        {
+          number: '2+',
+          subtitle: '',
+          text: 'years of development'
+        },
+        {
+          number: 'x2-2,5\n times',
+          subtitle: '',
+          text: 'hosts increased'
+        },
+        {
+          number: 'x10 (150)\n times',
+          subtitle: '',
+          text: 'cars increased'
+        },
+        {
+          number: '7000',
+          subtitle: '',
+          text: 'total orders'
+        },
+        {
+          number: '100 000',
+          subtitle: '/ \nMay 2024',
+          text: 'page viewers'
+        }
+      ],
+      offer: {
+        description:
+          'We made a plan for 3 months of developing an project&apos;s MVP version with a transition from WordPress to custom technologies with an extensible architecture.',
+        technologies: 'React.js, Node.js, Express.js, MongoDB, AWS, Lambda, S3, Stripe',
+        results:
+          'Over 2 years of collaboration, we have developed not only a stable MVP version of the project, but also achieved automation of a huge number of processes: registration, online booking, online payment, scheduling for hosts and vehicles, online calculation of payments, etc.',
+        review:
+          '«For my business I needed an online shop with inventory management. I have experience in the space so I know the type of software languages i wanted to use. A responsive webapp on AWS with a React front end. From the start Tony and his team helped me with setup process. The team suggested the right road-map and keep delivering what&apos;s agreed upon on time. The webapp is now live and reliably running 24/7. I, my team, and customers love the webapp. We are excited to see new features go live and enjoy working with InSol Group».'
+      },
+      quote: '“ We enjoy working with InSol Group ” — ',
+      author: 'Car Rental team'
+    }
+  },
+  {
+    name: 'Under NDA',
+    year: 'February 2023',
+    type: 'Food Safety Management Software',
+    description:
+      'Lorem ipsum dolor sit amet, consectetur adipisicing elit. Blanditiis ut repellat recusandae quaerat iusto? Magni dicta doloremque quia minus. Quaerat eos, cumque omnis neque nesciunt libero atque debitis. Quasi, repudiandae!',
+    problem:
+      'Search for a new Technical Lead who will take over the development on the backend and the architectural part, understand and restore the documentation and stabilize the application. It is also necessary to refine and develop the functionality, fix bugs, and optimize the speed of the application.',
+    problemStrong: '',
+    tags: ['Mobile Development', 'Food', 'Yammi'],
+    image: '/images/cases.png',
+    case: {
+      numbers: [
+        {
+          number: '1+',
+          subtitle: '',
+          text: 'years of development'
+        },
+        {
+          number: 'x2-2,5 \ntimes',
+          subtitle: '',
+          text: 'tenants increased'
+        },
+        {
+          number: 'x1,2-1,5',
+          subtitle: '',
+          text: 'app speed'
+        }
+      ],
+      offer: {
+        description:
+          'We provided a technical leader and a backend specialist rolled into one, drew up a plan for restoring all lost access and transferring settings to Heroku hosting. There was provided a priority plan for optimizing and stabilizing the application.',
+        technologies: 'Angular, JavaScript, Node.js, Express.js, MongoDB, Heroku hosting',
+        results:
+          'The application has stabilized, requests no longer break the software. Cooperation with existing clients and attracting new ones continues; about 12 tenants (companies) have been launched, of which 3-4 are large.',
+        review: ''
+      },
+      quote: '',
+      author: ''
+    }
+  }
+]
+
 const data = {
   services,
   technologies,
@@ -397,7 +494,8 @@ const data = {
   ourWork,
   Industries,
   fullTechnologies,
-  howWeWork
+  howWeWork,
+  projects
 }
 
 export default data
