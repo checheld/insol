@@ -6,8 +6,9 @@ import ContactUs from '@/components/sections/main/ContactUs'
 import data from '@/common/data'
 import Icons from '@/common/icons'
 import '@/components/sections/cases/styles.sass'
+import '@/components/sections/cases/media.sass'
 import './styles.sass'
-// import './media.sass'
+import './media.sass'
 
 export default function CasesCarousel() {
   const params = useSearchParams()
@@ -60,7 +61,7 @@ export default function CasesCarousel() {
                 <span>{number.text}</span>
               </div>
             ))}
-            <div className='case__info__quote'>
+            <div className='case__info__quote desktop'>
               <blockquote>{project.case.quote}</blockquote>
               <p>{project.case.author}</p>
             </div>
@@ -82,7 +83,11 @@ export default function CasesCarousel() {
                 <Icons.FeedbackArrow />
                 <h3>Customer’s review</h3>
                 <hr />
+                <div className='case__info__quote mobile'>
+                  <blockquote>{project.case.quote}</blockquote>
+                </div>
                 <em>{project.case.offer.review}</em>
+                <p className='case__info__quote__author'>{project.case.author}</p>
               </>
             )}
           </div>

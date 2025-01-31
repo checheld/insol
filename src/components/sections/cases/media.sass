@@ -1,3 +1,19 @@
 @use 'src/styles/mixin.sass' as *
 @use 'src/styles/extends.sass' as *
 @use 'src/styles/variables.sass' as *
+
+@media (max-width: 530px)
+
+  .carousel
+
+    &__card__info__item
+
+      &__text
+        font-size: 16px
+        line-height: 20px
+
+      &.year > hr
+        width: 102px
+
+      &.type > hr
+        width: 42px

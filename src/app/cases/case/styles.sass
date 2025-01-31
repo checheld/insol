@@ -3,6 +3,7 @@
 @use 'src/styles/variables.sass' as *
 
 .case
+  container: case-page / inline-size
   position: relative
 
   &__top-banner
@@ -63,7 +64,7 @@
       @include flex(center, 20, row, flex-start)
 
       div
-        width: 145px
+        min-width: 145px
         height: 145px
         @include flex(center, 0, column, center)
         text-align: center
@@ -83,8 +84,18 @@
       width: 300px
       padding-top: 240px
 
+      &__author
+        display: none
+
+      &.desktop
+        display: block
+
+      &.mobile
+        display: none
+
       blockquote
         margin-bottom: 20px
+        text-transform: uppercase
         @extend %subtitle-1
         color: $primary-white
 
