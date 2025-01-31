@@ -17,24 +17,26 @@ export default function CasesCarousel() {
       <h2>Cases</h2>
       <div className='carousel__container'>
         <div className='carousel__card' key={index}>
-          <h3>{projects[index].name}</h3>
-          <div className='carousel__card__info'>
-            <div className='carousel__card__info__item year'>
-              <span className='carousel__card__info__item__title'>Year</span>
-              <hr />
-              <span className='carousel__card__info__item__text'>{projects[index].year}</span>
+          <div className='carousel__card__wrapper'>
+            <h3>{projects[index].name}</h3>
+            <div className='carousel__card__info'>
+              <div className='carousel__card__info__item year'>
+                <span className='carousel__card__info__item__title'>Year</span>
+                <hr />
+                <span className='carousel__card__info__item__text'>{projects[index].year}</span>
+              </div>
+              <div className='carousel__card__info__item type'>
+                <span className='carousel__card__info__item__title'>Project type</span>
+                <hr />
+                <span className='carousel__card__info__item__text'>{projects[index].type}</span>
+              </div>
             </div>
-            <div className='carousel__card__info__item type'>
-              <span className='carousel__card__info__item__title'>Project type</span>
-              <hr />
-              <span className='carousel__card__info__item__text'>{projects[index].type}</span>
+            <p>{projects[index].description}</p>
+            <div className='carousel__card__tags'>
+              {projects[index].tags.map((tag, index) => (
+                <span key={index}>{tag}</span>
+              ))}
             </div>
-          </div>
-          <p>{projects[index].description}</p>
-          <div className='carousel__card__tags'>
-            {projects[index].tags.map((tag, index) => (
-              <span key={index}>{tag}</span>
-            ))}
           </div>
           <div className='carousel__card__button'>
             <Link href={`/cases/case/?${index}`}>

@@ -17,7 +17,10 @@
     padding: 70px
     background: rgba(155, 68, 4, 0.7)
     backdrop-filter: blur(30px)
-    animation: expandUp 1s ease-in-out
+
+    &__wrapper
+      @include flex(flex-start, 30, column, center)
+      animation: expandUp 1s ease-in-out
 
     &__info
       @include flex(flex-start, 20, column, center)
