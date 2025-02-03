@@ -477,6 +477,59 @@ const projects = [
       quote: '',
       author: ''
     }
+  },
+  {
+    name: 'Blue Rock',
+    year: '2017 - current',
+    type: 'Blue Rock app',
+    description:
+      'Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis expedita aliquam laudantium nam aspernatur voluptatem similique delectus vitae porro, ducimus perspiciatis debitis architecto nulla itaque, omnis molestiae totam! Odio, delectus.',
+    problem:
+      'Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis expedita aliquam laudantium nam aspernatur voluptatem similique delectus vitae porro, ducimus perspiciatis debitis architecto nulla itaque, omnis molestiae totam! Odio, delectus.',
+    problemStrong:
+      ' Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis expedita aliquam laudantium nam aspeis debitis architecto nulla itaque, omnis molestiae totam! Odio, delectus.',
+    tags: ['Mobile Development', 'Blue Rock', 'Artyom Analitics'],
+    image: '/images/cases.png',
+    case: {
+      numbers: [
+        {
+          number: '2+',
+          subtitle: '',
+          text: 'years of development'
+        },
+        {
+          number: 'x2-2,5\n times',
+          subtitle: '',
+          text: 'hosts increased'
+        },
+        {
+          number: 'x10 (150)\n times',
+          subtitle: '',
+          text: 'cars increased'
+        },
+        {
+          number: '7000',
+          subtitle: '',
+          text: 'total orders'
+        },
+        {
+          number: '100 000',
+          subtitle: '/ \nMay 2024',
+          text: 'page viewers'
+        }
+      ],
+      offer: {
+        description:
+          'Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo dolore accusamus omnis. Tempora reprehenderit cupiditate iste quidem impedit ex culpa, ea temporibus voluptatibus. Architecto esse, enim maxime quasi labore qui.',
+        technologies: 'React.js, Node.js, Express.js, MongoDB, AWS, Lambda, S3, Stripe',
+        results:
+          'Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo dolore accusamus omnis. Tempora reprehenderit cupiditate iste quidem impedit ex culpa, ea temporibus voluptatibus. Architecto esse, enim maxime quasi labore qui.ration, online booking, online payment, scheduling for hosts and vehicles, online calculation of payments, etc.',
+        review:
+          '«Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo dolore accusamus omnis. Tempora reprehenderit cupiditate iste quidem impedit ex culpa, ea temporibus voluptatibus. Architecto esse, enim maxime quasi labore qui.use. A responsive webapp on AWS with a React front end. From the start Tony and his team helped me with setup process. The team suggested the right road-map and keep delivering what&apos;s agreed upon on time. The webapp is now live and reliably running 24/7. I, my team, and customers love the webapp. We are excited to see new features go live and enjoy working with InSol Group».'
+      },
+      quote: '“ We enjoy working with InSol Group ” — ',
+      author: 'Ivan'
+    }
   }
 ]
 

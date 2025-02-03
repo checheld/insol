@@ -26,7 +26,7 @@
       @include flex(flex-start, 20, column, center)
 
       &__item
-        @include flex(center, 25, row, center)
+        @include flex(flex-start, 25, row, center)
 
         &__title
           text-wrap: nowrap
@@ -39,15 +39,18 @@
 
         &.year > hr
           width: 142px
+          margin-top: 12px
 
         &.type > hr
           width: 81px
+          margin-top: 12px
 
         hr
           border: 0.5px dashed $secondary-grey
 
     &__tags
-      @include flex(flex-start, 5, row, center)
+      @include flex(center, 5, row, flex-start)
+      flex-wrap: wrap
 
       span
         padding: 4px 12px
