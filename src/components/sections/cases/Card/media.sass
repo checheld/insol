@@ -1,0 +1,47 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+@media (max-width: 900px)
+
+  .carousel-card
+    padding: 50px 30px
+
+    &__info__item
+
+      &.year > hr
+        width: 115px
+
+      &.type > hr
+        width: 55px
+
+@media (max-width: 530px)
+
+  .carousel-card
+    padding: 30px 20px 50px
+
+    &__wrapper
+      gap: 20px
+
+    &__info__item
+      gap: 10px
+
+      &__text
+        font-size: 16px
+        line-height: 20px
+
+      &.year > hr
+        width: 82px
+        margin-top: 10px
+
+      &.type > hr
+        width: 26px
+        margin-top: 10px
+
+@media (max-width: 400px)
+
+  .carousel-card
+
+    &__button > a > button
+      width: 100%
+      margin-top: 20px
