@@ -1,30 +1,8 @@
 import Link from 'next/link'
+import data from '@/common/data'
 import Icons from '@/common/icons'
 import './styles.sass'
 import './media.sass'
-
-const socialMedia = [
-  {
-    icon: <Icons.Telegram />,
-    link: 'https://t.me/insol_group'
-  },
-  {
-    icon: <Icons.Up />,
-    link: 'https://www.upwork.com/agencies/1756973020505825280/'
-  },
-  {
-    icon: <Icons.Linkedin />,
-    link: 'https://www.linkedin.com/company/insol-group/'
-  },
-  {
-    icon: <Icons.Instagram />,
-    link: 'https://www.instagram.com/insol_group/'
-  },
-  {
-    icon: <Icons.Facebook />,
-    link: 'https://www.facebook.com/InSolGroup/'
-  }
-]
 
 export default function Footer() {
   const year = new Date().getFullYear()
@@ -55,7 +33,7 @@ export default function Footer() {
                     <Link href='/cases'>Our Cases</Link>
                   </li>
                   <li>
-                    <Link href='/contacts'>Contacts</Link>
+                    <Link href='/#contact-us'>Contacts</Link>
                   </li>
                 </ul>
               </div>
@@ -87,7 +65,7 @@ export default function Footer() {
         <div className='footer__secInfo'>
           <span>{`© ${year} InSol Group. All rights reserved.`}</span>
           <div className='footer__secInfo__socialMedia'>
-            {socialMedia.map((el, i) => (
+            {data.socialMedia.map((el, i) => (
               <a href={el.link} target='_blank' key={i}>
                 <div>{el.icon}</div>
               </a>

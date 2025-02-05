@@ -5,8 +5,8 @@ import { useSearchParams } from 'next/navigation'
 import ContactUs from '@/components/sections/main/ContactUs'
 import data from '@/common/data'
 import Icons from '@/common/icons'
-import '@/components/sections/cases/styles.sass'
-import '@/components/sections/cases/media.sass'
+import '@/components/sections/cases/components/Card/styles.sass'
+import '@/components/sections/cases/components/Card/media.sass'
 import './styles.sass'
 import './media.sass'
 
@@ -22,24 +22,24 @@ export default function CasesCarousel() {
         <div className='case__card__wrapper'>
           <div className='case__card__title'>
             <h1>{project.name}</h1>
-            <div className='carousel__card__tags'>
-              <div className='carousel__card__tags'>
+            <div className='carousel-card__tags'>
+              <div className='carousel-card__tags'>
                 {project.tags.map((tag, index) => (
                   <span key={index}>{tag}</span>
                 ))}
               </div>
             </div>
           </div>
-          <div className='carousel__card__info'>
-            <div className='carousel__card__info__item year'>
-              <span className='carousel__card__info__item__title'>Year</span>
+          <div className='carousel-card__info'>
+            <div className='carousel-card__info__item year'>
+              <span className='carousel-card__info__item__title'>Year</span>
               <hr />
-              <span className='carousel__card__info__item__text'>{project.year}</span>
+              <span className='carousel-card__info__item__text'>{project.year}</span>
             </div>
-            <div className='carousel__card__info__item type'>
-              <span className='carousel__card__info__item__title'>Project type</span>
+            <div className='carousel-card__info__item type'>
+              <span className='carousel-card__info__item__title'>Project type</span>
               <hr />
-              <span className='carousel__card__info__item__text'>{project.type}</span>
+              <span className='carousel-card__info__item__text'>{project.type}</span>
             </div>
           </div>
           <div className='case__card__problem'>

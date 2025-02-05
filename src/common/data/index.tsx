@@ -1,5 +1,28 @@
 import Icons from '../icons'
 
+const socialMedia = [
+  {
+    icon: <Icons.Telegram />,
+    link: 'https://t.me/insol_group'
+  },
+  {
+    icon: <Icons.Up />,
+    link: 'https://www.upwork.com/agencies/1756973020505825280/'
+  },
+  {
+    icon: <Icons.Linkedin />,
+    link: 'https://www.linkedin.com/company/insol-group/'
+  },
+  {
+    icon: <Icons.Instagram />,
+    link: 'https://www.instagram.com/insol_group/'
+  },
+  {
+    icon: <Icons.Facebook />,
+    link: 'https://www.facebook.com/InSolGroup/'
+  }
+]
+
 const services = [
   {
     icon: <Icons.Serv1 />,
@@ -483,7 +506,7 @@ const projects = [
     year: '2017 - current',
     type: 'Blue Rock app',
     description:
-      'Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis expedita aliquam laudantium nam aspernatur voluptatem similique delectus vitae porro, ducimus perspiciatis debitis architecto nulla itaque, omnis molestiae totam! Odio, delectus.',
+      'Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis expedita aliquam laudantium similique delectus vitae porro, ducimus perspiciatis debitis architecto nulla itaque, omnis molestiae totam! Odio, delectus.',
     problem:
       'Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis expedita aliquam laudantium nam aspernatur voluptatem similique delectus vitae porro, ducimus perspiciatis debitis architecto nulla itaque, omnis molestiae totam! Odio, delectus.',
     problemStrong:
@@ -534,6 +557,7 @@ const projects = [
 ]
 
 const data = {
+  socialMedia,
   services,
   technologies,
   skills,

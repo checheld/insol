@@ -40,7 +40,7 @@ export default function Skills() {
         <div className='skills__contact-us__card'>
           <h3>Ready to Discuss Your Project?</h3>
           <p>Contact us today to best estimate your project.</p>
-          <Link href='/about'>
+          <Link href='/#contact-us'>
             <button className='button white'>estimate my idea</button>
           </Link>
         </div>

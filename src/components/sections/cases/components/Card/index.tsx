@@ -7,11 +7,12 @@ import './media.sass'
 interface IProps {
   project: IProject
   index: number
+  isActive?: boolean
 }
 
-export default function CarouselCard({ project, index }: IProps) {
+export default function CarouselCard({ project, index, isActive }: IProps) {
   return (
-    <div className='carousel-card' key={index}>
+    <div className={`carousel-card ${isActive ? 'active' : 'passive'}`} key={index}>
       <div className='carousel-card__wrapper'>
         <h3>{project.name}</h3>
         <div className='carousel-card__info'>

@@ -58,6 +58,14 @@
     button
       margin-left: auto
 
+  &.passive
+    scale: 0.95
+    background: rgba(155, 68, 4, 0.4)
+    animation: fromActiveToPassive 1s ease-in-out
+
+  &.active
+    animation: fromPassiveToActive 1s ease-in-out
+
   h3
     color: $primary-white
 
@@ -73,3 +81,21 @@
   to
     opacity: 1
     transform: translateY(0)
+
+@keyframes fromActiveToPassive
+  from
+    scale: 1
+    background: rgba(155, 68, 4, 0.7)
+
+  to
+    scale: 0.95
+    background: rgba(155, 68, 4, 0.4)
+
+@keyframes fromPassiveToActive
+  from
+    scale: 0.95
+    background: rgba(155, 68, 4, 0.4)
+
+  to
+    scale: 1
+    background: rgba(155, 68, 4, 0.7)
