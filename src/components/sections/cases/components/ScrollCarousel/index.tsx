@@ -74,7 +74,7 @@ export default function ScrollCarousel({ index, setIndex }: IProps) {
       if (ref.current) {
         ref.current!.removeEventListener('touchstart', handleTouchStart)
         ref.current!.removeEventListener('touchmove', handleTouchMove)
-        ref.current!.removeEventListener('touchmove', handleScroll)
+        ref.current!.removeEventListener('touchend', handleScroll)
       }
     }
   }, [ref, index])

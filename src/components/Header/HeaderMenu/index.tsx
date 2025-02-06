@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Icons from '@/common/icons'
 import './styles.sass'
+import './media.sass'
 
 export default function HeaderMenu() {
   const handleClose = () => {

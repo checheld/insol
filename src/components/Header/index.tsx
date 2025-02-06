@@ -13,10 +13,10 @@ export default function Header() {
   const [isHide, setIsHide] = useState(false)
 
   useEffect(() => {
-    window.pageYOffset > 90 ? setColor('grey') : setColor('transparent')
+    window.pageYOffset > 0 ? setColor('grey') : setColor('transparent')
 
     const checkScrollPosition = () => {
-      window.pageYOffset > 90 ? setColor('grey') : setColor('transparent')
+      window.pageYOffset > 0 ? setColor('grey') : setColor('transparent')
     }
     window.addEventListener('scroll', checkScrollPosition)
 
