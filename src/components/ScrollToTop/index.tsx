@@ -9,7 +9,7 @@ export default function ScrollToTop() {
 
   useEffect(() => {
     const handleCheckScroll = () => {
-      window.scrollY === 0 ? setIsHide(true) : setIsHide(false)
+      window.scrollY < 50 ? setIsHide(true) : setIsHide(false)
     }
     window.addEventListener('scroll', handleCheckScroll)
 

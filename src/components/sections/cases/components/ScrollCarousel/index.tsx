@@ -51,6 +51,7 @@ export default function ScrollCarousel({ index, setIndex }: IProps) {
   }
 
   useEffect(() => {
+    const refCurrent = ref.current! // important for removeEventListener working correctly
     let touchStart: { x: number } | null, touchPosition: { x: number } | null
     const handleTouchStart = (e: TouchEvent) => {
       touchStart = { x: e.touches[0].clientX }
@@ -66,15 +67,15 @@ export default function ScrollCarousel({ index, setIndex }: IProps) {
         touchPosition = null
       }
     }
-    ref.current!.addEventListener('touchstart', handleTouchStart)
-    ref.current!.addEventListener('touchmove', handleTouchMove)
-    ref.current!.addEventListener('touchend', handleScroll)
+    refCurrent.addEventListener('touchstart', handleTouchStart)
+    refCurrent.addEventListener('touchmove', handleTouchMove)
+    refCurrent.addEventListener('touchend', handleScroll)
 
     return () => {
-      if (ref.current) {
-        ref.current!.removeEventListener('touchstart', handleTouchStart)
-        ref.current!.removeEventListener('touchmove', handleTouchMove)
-        ref.current!.removeEventListener('touchend', handleScroll)
+      if (refCurrent) {
+        refCurrent.removeEventListener('touchstart', handleTouchStart)
+        refCurrent.removeEventListener('touchmove', handleTouchMove)
+        refCurrent.removeEventListener('touchend', handleScroll)
       }
     }
   }, [ref, index])

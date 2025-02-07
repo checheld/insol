@@ -508,7 +508,7 @@ const projects = [
     description:
       'Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis expedita aliquam laudantium similique delectus vitae porro, ducimus perspiciatis debitis architecto nulla itaque, omnis molestiae totam! Odio, delectus.',
     problem:
-      'Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis expedita aliquam laudantium nam aspernatur voluptatem similique delectus vitae porro, ducimus perspiciatis debitis architecto nulla itaque, omnis molestiae totam! Odio, delectus.',
+      'Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis expedita aliquam laudantium nam aspernatur voluptatem similique delectus vitae porro.',
     problemStrong:
       ' Lorem, ipsum dolor sit amet consectetur adipisicing elit. Blanditiis expedita aliquam laudantium nam aspeis debitis architecto nulla itaque, omnis molestiae totam! Odio, delectus.',
     tags: ['Mobile Development', 'Blue Rock', 'Artyom Analitics'],

@@ -27,11 +27,8 @@ export default function Header() {
     const checkScrollDirection = () => {
       const scrollPosition = document.documentElement.scrollTop
 
-      if (scrollPosition > prevScrollPosition) {
-        setIsHide(true)
-      } else {
-        setIsHide(false)
-      }
+      if (scrollPosition > prevScrollPosition) setIsHide(true)
+      else setIsHide(false)
 
       setPrevScrollPosition(scrollPosition)
     }
