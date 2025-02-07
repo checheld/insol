@@ -90,15 +90,15 @@ export default function ScrollCarousel({ index, setIndex }: IProps) {
   }, [index])
 
   return (
-    <>
-      <div ref={ref} className='carousel__container__cards'>
+    <div className='carousel__scroll'>
+      <div ref={ref} className='carousel__scroll__cards'>
         {projects.map((el, i) => (
           <div key={i}>
             <CarouselCard project={el} index={index} isActive={i === index} />
           </div>
         ))}
       </div>
-      <div className='carousel__container__arrows'>
+      <div className='carousel__scroll__arrows'>
         <Arrows
           handleNext={handleNext}
           handlePrev={handlePrev}
@@ -106,6 +106,6 @@ export default function ScrollCarousel({ index, setIndex }: IProps) {
           disablePrev={isDisablePrev}
         />
       </div>
-    </>
+    </div>
   )
 }

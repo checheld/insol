@@ -9,10 +9,18 @@
     padding: 70px 50px 0
     overflow: hidden
 
-    &__container
-      flex-direction: column
-      align-items: flex-start
-      gap: 30px
+    &__fade
+      display: none
+
+    &__scroll
+      @include flex(flex-start, 30, column, center)
+
+      &__cards
+        @include flex(center, 0, row, center)
+
+        & > div
+          align-self: stretch
+          flex-shrink: 0
 
       &__arrows
         width: 100%

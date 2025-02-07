@@ -21,9 +21,9 @@ export default function FadeCarousel({ index, setIndex }: IProps) {
   }
 
   return (
-    <>
+    <div className='carousel__fade'>
       <CarouselCard project={projects[index]} index={index} isActive />
       <Arrows handleNext={handleNext} handlePrev={handlePrev} />
-    </>
+    </div>
   )
 }

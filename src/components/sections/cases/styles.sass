@@ -8,15 +8,11 @@
   margin: 0 auto
   padding: 70px 0
 
-  &__container
+  &__fade
     @include flex(flex-end, 90, row, center)
 
-    &__cards
-      @include flex(center, 0, row, center)
-
-      & > div
-        align-self: stretch
-        flex-shrink: 0
+  &__scroll
+    display: none
 
   h2
     margin-bottom: 50px
