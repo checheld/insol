@@ -16,7 +16,8 @@ export default function Header() {
     window.pageYOffset > 0 ? setColor('grey') : setColor('transparent')
 
     const checkScrollPosition = () => {
-      window.pageYOffset > 0 ? setColor('grey') : setColor('transparent')
+      // not 0 because of safari top bar behavior
+      window.pageYOffset > 1 ? setColor('grey') : setColor('transparent')
     }
     window.addEventListener('scroll', checkScrollPosition)
 

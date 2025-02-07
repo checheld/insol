@@ -11,14 +11,10 @@ const timing = {
   fill: 'both' as FillMode
 }
 
-interface IProps {
-  index: number
-  setIndex: (index: number) => void
-}
-
-export default function ScrollCarousel({ index, setIndex }: IProps) {
+export default function ScrollCarousel() {
   const ref = useRef<HTMLDivElement>(null)
   const projects = data.projects
+  const [index, setIndex] = useState(0)
   const [isDisableNext, setIsDisableNext] = useState(false)
   const [isDisablePrev, setIsDisablePrev] = useState(false)
 

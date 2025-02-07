@@ -18,7 +18,7 @@ export default function ScrollToTop() {
 
   const scrollToTop = () =>
     window.scrollTo({
-      top: 0,
+      top: 1, // not 0 because of safari top bar behavior
       behavior: 'smooth'
     })
 
