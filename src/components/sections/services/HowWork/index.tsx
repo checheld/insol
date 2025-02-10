@@ -8,7 +8,7 @@ import './media.sass'
 export default function HowWork() {
   const array = data.howWeWork
   const numbers = [1, 2, 3, 4, 5, 6]
-  const isMobile = useMemo(() => window.outerWidth < 740, [])
+  const isMobile = useMemo(() => typeof window !== 'undefined' && window.outerWidth < 740, [])
   const [firstArr] = useState(array.slice(0, 3))
   const [secArr, setSecArr] = useState(array.slice(3, 6))
 

@@ -10,7 +10,7 @@ import '@/components/sections/cases/components/Card/media.sass'
 import './styles.sass'
 import './media.sass'
 
-export default function CasesCarousel() {
+export default function CasePage() {
   const params = useSearchParams()
   const index = Number(String(params).slice(0)[0])
   const project = data.projects[index]

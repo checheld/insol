@@ -26,7 +26,7 @@ export default function ServicesPage() {
       <section className='service__industries'>
         <div className='service__industries__wrapper'>
           <h2>Industries</h2>
-          <div className='service__industries__list'>
+          <div>
             {data.Industries.map((industry, index) => (
               <div className='service__industries__element' key={index}>
                 <h4>{industry.name}</h4>

@@ -1,3 +1,4 @@
+import { Suspense } from 'react'
 import type { Metadata } from 'next'
 import localFont from 'next/font/local'
 import Header from '@/components/Header'
@@ -29,7 +30,7 @@ export default function RootLayout({
     <html lang='en'>
       <body className={`App ${karlaFont.variable} ${fjallaFont.variable}`}>
         <Header />
-        {children}
+        <Suspense>{children}</Suspense>
         <Footer />
         <ScrollToTop />
       </body>
