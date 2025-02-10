@@ -30,6 +30,9 @@ export default function Footer() {
                     <Link href='/about'>About Us</Link>
                   </li>
                   <li>
+                    <Link href='/services'>Services</Link>
+                  </li>
+                  <li>
                     <Link href='/cases'>Our Cases</Link>
                   </li>
                   <li>
