@@ -7,8 +7,11 @@ export default function HeaderMenu() {
   const handleClose = () => {
     const menu = document.getElementById('menu')
     const body = document.getElementsByTagName('body')[0]
-    menu!.classList.remove('expand')
+    menu!.classList.add('close')
     body.style.overflow = 'auto'
+    setTimeout(() => {
+      menu!.classList.remove('expand', 'close')
+    }, 900)
   }
 
   return (
