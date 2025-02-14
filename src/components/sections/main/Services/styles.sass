@@ -28,6 +28,7 @@
       p
         max-width: 620px
         margin-top: 20px
+        margin-left: 120px
         @extend %body-small
         color: $secondary-accent-30
 
@@ -35,9 +36,8 @@
         width: 100%
 
       details[open]
-        animation: slide .3s ease-in-out
 
-        summary:before
+        summary:after
           content: ''
           width: 25px
           height: 1px
@@ -47,25 +47,18 @@
       summary
         cursor: pointer
         display: block
+        @include flex(center, 0, row, space-between)
+
+        div
+          @include flex(center, 20, row, flex-start)
 
       summary::-webkit-details-marker
         display: none
 
-      summary::before
+      summary::after
         content: ''
         width: 25px
         height: 25px
         margin-left: 10px
         background: url('/images/plus.svg')
         transition: 0.4s
-        float: right
-
-@keyframes slide
-
-  0%
-    opacity: 0
-    transform: translate(0, -10px)
-
-  100%
-    opacity: 1
-    transform: translate(0, 0)

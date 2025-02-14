@@ -14,9 +14,9 @@ export default function Footer() {
           <div className='footer__image' />
           <div className='footer__links'>
             <p>
-              Develop amazing digital experiences that create more
+              Develop amazing digital experiences that create more&nbsp;
               <br />
-              &nbsp; happy in the world.
+              happy in the world.
             </p>
             <hr />
             <div className='footer__links__wrapper'>
