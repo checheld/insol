@@ -1,5 +1,4 @@
 import { Suspense } from 'react'
-import type { Metadata } from 'next'
 import localFont from 'next/font/local'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
@@ -15,11 +14,6 @@ const fjallaFont = localFont({
   src: '../common/fonts/FjallaOne-Regular.woff',
   variable: '--fjalla-font'
 })
-
-export const metadata: Metadata = {
-  title: 'Insol Group',
-  description: 'Insol Group'
-}
 
 export default function RootLayout({
   children

@@ -1,5 +1,6 @@
 'use client'
 
+import type { Metadata } from 'next'
 import { useState } from 'react'
 import Input from '@/components/Input'
 import BudgetSelect from './Budget'
@@ -9,6 +10,27 @@ import data from '@/common/data'
 import Icons from '@/common/icons'
 import './styles.sass'
 import './media.sass'
+
+export const metadata: Metadata = {
+  title: 'Contact Us – [InSol Group]',
+  description:
+    'Get in touch for a consultation on your product development and receive a comprehensive business audit before initiating your project.',
+  metadataBase: new URL('https://insolgroup.dev/#contact-us'),
+  keywords: [
+    'IT project consultation',
+    'business audit services',
+    'custom web application inquiry',
+    'software development contact',
+    'e-commerce platform consultation',
+    'tourism and hospitality IT solutions contact',
+    'healthcare application development inquiry',
+    'education technology development contact',
+    'logistics and transport software consultation',
+    'manufacturing industry IT solutions inquiry',
+    'startup IT development contact',
+    'booking system development consultation'
+  ]
+}
 
 interface IErrors {
   name?: string
