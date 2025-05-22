@@ -42,7 +42,7 @@ export default function Services() {
   })
   return (
     <section className='services'>
-      <h2>services</h2>
+      <h2>Our Services</h2>
       <div className='services__list'>
         {data.services.map((el, i) => (
           <div className='services__list__element' key={i}>

@@ -26,23 +26,23 @@ const socialMedia = [
 const services = [
   {
     icon: <Icons.Serv1 />,
-    name: 'Project audit (existing or planned)',
-    text: 'We conduct an analysis of an existing or planned IT product to assess its alignment with the customer’s business processes, security, and potential for upgrades.The audit results will be a presentation with our recommendations, market trends, and our vision.'
+    name: 'Project Audit (Existing or Planned)',
+    text: 'We analyze your existing or planned IT product to evaluate its alignment with your business processes, security standards, and scalability. Our audit includes a detailed presentation with strategic recommendations, industry trends, and our vision for your product’s growth.'
   },
   {
     icon: <Icons.Serv2 />,
     name: 'Technical Specification (TS)',
-    text: 'We conduct an analysis of an existing or planned IT product to assess its alignment with the customer’s business processes, security, and potential for upgrades.The audit results will be a presentation with our recommendations, market trends, and our vision.'
+    text: 'We define comprehensive technical requirements to ensure a clear development roadmap, minimizing risks and aligning with your business goals.'
   },
   {
     icon: <Icons.Serv3 />,
-    name: 'Short-term development',
-    text: 'We conduct an analysis of an existing or planned IT product to assess its alignment with the customer’s business processes, security, and potential for upgrades.The audit results will be a presentation with our recommendations, market trends, and our vision.'
+    name: 'Short-Term Development',
+    text: 'We deliver rapid, high-impact solutions to test ideas or meet urgent business needs without compromising on quality.'
   },
   {
     icon: <Icons.Serv4 />,
-    name: 'Long-term development',
-    text: 'We conduct an analysis of an existing or planned IT product to assess its alignment with the customer’s business processes, security, and potential for upgrades.The audit results will be a presentation with our recommendations, market trends, and our vision.'
+    name: 'Long-Term Development',
+    text: 'We provide scalable and sustainable development solutions, ensuring continuous product growth and adaptability to changing market demands.'
   }
 ]
 
@@ -83,33 +83,33 @@ const technologies = [
 
 const skills = [
   {
-    title: 'automation',
-    description: 'of client business processes',
+    title: 'Business Process Automation',
+    description: 'Optimizing operations and reducing manual effort.',
     identifier: 'automation'
   },
   {
-    title: 'increase in income',
-    description: 'development with a minimum budget and high efficiency',
+    title: 'Cost-Effective Revenue Growth',
+    description: 'Maximizing ROI with minimal investment.',
     identifier: 'income'
   },
   {
-    title: 'app sales',
-    description: 'reputation application',
+    title: 'Boosted Sales & Reputation',
+    description: 'Strengthening brand presence through tailored solutions.',
     identifier: 'sales'
   },
   {
-    title: 'unique specialists',
-    description: 'tailored to client requests',
+    title: 'Reduced Hiring Costs & Time',
+    description: 'Providing expert IT specialists on demand.',
     identifier: 'specialists'
   },
   {
-    title: 'reduction of budget and time',
-    description: 'for in-house search',
+    title: 'Access to Niche Experts',
+    description: 'Matching specialists to your project’s needs.',
     identifier: 'reduction'
   },
   {
-    title: 'development delegation',
-    description: 'to the IT team',
+    title: 'Seamless IT Delegation',
+    description: 'Handling development for a hassle-free process.',
     identifier: 'development'
   }
 ]
@@ -212,38 +212,39 @@ const people = [
 ]
 
 const advantages = [
-  'We streamline processes to enable you to focus on business growth rather than manual tasks.',
-  'We are able to develop an application for testing hypotheses within a minimal budget and in a short timeframe.',
-  'By utilizing our specialist team, we minimize the costs associated with recruiting employees for your team, with the risks being shouldered by us.',
-  'We tailor our search for a specialist to align with your unique requirements (based on agreement).',
-  'By entrusting us with product development, you can dedicate more time to your core business. We handle tasks such as selecting technologies, outlining requirements, and developing architecture.'
+  'Streamlined Processes: We optimize operations, allowing you to focus on scaling your business instead of managing manual tasks.',
+  'Cost-Effective Testing: We can rapidly develop applications to test ideas and hypotheses on a minimal budget and within short timelines.',
+  'Reduced Hiring Costs and Risks: Leverage our specialized team without the expense and risk of in-house recruitment.',
+  'Tailored Talent Solutions: We match specialists to your specific needs for a perfect fit.',
+  'Focus on Core Business: We handle technology selection, requirements, and architecture, freeing you to concentrate on strategy.',
+  'End-to-End Accountability: We take full responsibility for project outcomes, ensuring your satisfaction.'
 ]
 
 const values = [
   {
     icon: <Icons.Trust />,
     title: 'Trust',
-    text: 'We cultivate relationships built on mutual trust among team members and partners, genuinely believing in our abilities and providing support to one another.'
+    text: 'We build relationships on mutual trust, believing in each other’s abilities and offering genuine support.'
   },
   {
     icon: <Icons.Respect />,
     title: 'Respect',
-    text: 'We value and respect each team member, consider their opinions, and strive to foster understanding.'
+    text: 'We value every team member’s perspective, fostering an environment of understanding and collaboration.'
   },
   {
     icon: <Icons.Creativity />,
     title: 'Creativity',
-    text: 'We promote creativity, innovation, and actively seek out novel approaches to enhance our work. We are receptive to fresh ideas and eager to tackle new challenges.'
+    text: 'We embrace creativity and innovation, constantly exploring new ways to enhance our work and solve challenges.'
   },
   {
     icon: <Icons.Support />,
     title: 'Support',
-    text: 'We consistently assist one another in reaching shared goals and endeavor to create a positive environment for the growth of each team member.'
+    text: 'We actively support each other to achieve common goals, nurturing a positive space for growth and development.'
   },
   {
     icon: <Icons.Unity />,
     title: 'Unity',
-    text: 'We are a cohesive team, prepared to tackle challenges collectively. We support and encourage one another, strengthening our bonds.'
+    text: 'We stand together as one team, ready to face challenges collectively, strengthening our bonds through encouragement and teamwork'
   }
 ]
 
@@ -318,7 +319,7 @@ const Industries = [
   },
   {
     name: 'Startups',
-    description: ''
+    description: 'applications for SMB'
   }
 ]
 
@@ -377,32 +378,32 @@ const howWeWork = [
   {
     title: 'Audit',
     description:
-      'At the beginning of the process, the customer consults with our team to discuss their needs and goals in developing a web service.'
-  },
-  {
-    title: 'Design and Development',
-    description:
-      'Our team of designers and developers creates the design and functionality of the web service based on the customer’s requirements.'
-  },
-  {
-    title: 'Launch and support',
-    description:
-      'After successful testing, the web service is deployed on the server, and we provide support and maintenance for the customer.'
+      'We begin with a thorough consultation to understand your business objectives, target audience, and specific requirements for the web platform.'
   },
   {
     title: 'Planning',
     description:
-      'We develop a detailed project plan, including functional requirements, timelines, and budget.'
+      'Our team develops a comprehensive project roadmap with key functionalities, timelines, and budget to ensure a structured and efficient development process.'
+  },
+  {
+    title: 'Design & Development',
+    description:
+      'We transform your vision into reality by designing an intuitive user interface and developing robust functionality tailored to your needs.'
   },
   {
     title: 'Testing',
     description:
-      'Before launching the web service, our specialists conduct thorough testing to ensure its reliable operation.'
+      'Rigorous testing ensures optimal performance, security, and a seamless user experience across all devices and browsers.'
   },
   {
-    title: 'Feedback and improvements',
+    title: 'Launch & Support',
     description:
-      'We maintain an open channel of feedback with the customer to receive suggestions and feedback for improving the web service.'
+      'After successful testing, we deploy your web platform and provide continuous support, ensuring stability and reliability.'
+  },
+  {
+    title: 'Feedback & Improvement',
+    description:
+      'We actively collect and analyze your feedback to refine and enhance the platform, ensuring its continuous growth and alignment with your evolving business needs.'
   }
 ]
 

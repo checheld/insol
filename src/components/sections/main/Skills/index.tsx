@@ -8,7 +8,7 @@ export default function Skills() {
     <section className='skills'>
       <div className='skills__list'>
         <div className='skills__list__wrapper'>
-          <h2>customer needs we solve</h2>
+          <h2>customer needs we serve</h2>
           <div className='skills__list__container'>
             {data.skills.map((el, i) => (
               <div className={`skills__list__skill ${el.identifier}`} key={i}>
@@ -21,11 +21,8 @@ export default function Skills() {
       </div>
       <div className='skills__technologies'>
         <div className='skills__technologies__description'>
-          <h2>we use latest technologies</h2>
-          <p>
-            With our innovative approach and proven tracks, we&apos;ll take your business strategy
-            to the next level.
-          </p>
+          <h2>We leverage cutting-edge technologies.</h2>
+          <p>With our proven expertise, we’ll take your business strategy to the next level.</p>
         </div>
         <div className='skills__technologies__icons'>
           {data.technologies.map((el, i) => (

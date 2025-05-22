@@ -59,10 +59,11 @@ export default function AboutPage() {
           <h1 className='about__info__text__name'>InSol Group</h1>
           <hr />
           <p>
-            <b>InSol Group</b> was established in 2022.
-            <br />
-            However, our founder, also serving as a architect, brings over 10 years of experience in
-            the IT industry, continuously enhancing his skills year after year.
+            Founded in 2022,&nbsp;
+            <b>InSol Group</b> is backed by over a decade of experience in the IT industry, thanks
+            to our founder, who also serves as our lead architect. Continuously refining our
+            expertise, we ensure that our solutions are innovative, reliable, and tailored to your
+            business needs.
           </p>
         </div>
         <Image src='/images/team-1.png' alt='team' width={570} height={370} />
@@ -73,22 +74,22 @@ export default function AboutPage() {
           <br /> of your product
         </div>
         <p>
-          We serve as your bridge to excellence as a service provider. Handling all technical
-          languages, approaches, and methodologies is our forte. We specialize in translating
-          complex technical queries into clear and concise business language, engaging in
-          discussions with you to understand your product goals, anticipated outcomes, and
-          preferences.
+          We are your bridge to excellence, transforming complex technical challenges into clear
+          business solutions. Our strength lies in mastering all technical languages, methodologies,
+          and approaches. We engage in meaningful conversations to fully understand your product
+          goals, expected outcomes, and unique preferences, ensuring that our solutions are tailored
+          to your vision.
         </p>
       </section>
       <NumbersPeople />
       <section className='about__advantages'>
         <div className='about__advantages__left'>
           <p>
-            Our team stands out because we go beyond simply providing website development services.
-            We immerse ourselves in your business, analyzing its strengths, unique differentiators
-            from your competitors, and identify bottlenecks that may be holding you back from
-            growth. We believe that technology is just a means to an end, where a deep understanding
-            of business specifics guarantees success by 70 percent.
+            At InSol Group, we do more than just develop websites—we become an extension of your
+            team. We dive deep into your business, analyzing its strengths, unique market
+            differentiators, and pinpointing bottlenecks that may hinder growth. Our philosophy is
+            simple: technology is merely a tool, while a thorough understanding of your business is
+            the key to achieving 70% of your success.
           </p>
           <Image src='/images/advantages-1.png' alt='team' width={470} height={516} />
         </div>

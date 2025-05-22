@@ -9,15 +9,14 @@ export default function Goals() {
       <div className='goals__wrapper'>
         <div>
           <p>
-            Our goal is to create unique and innovative solutions tailored to your needs and goals.
-            Trust us with your project, and we will transform your idea into a successful&nbsp;
+            We specialize in creating innovative solutions tailored to your unique needs and goals.
+            Trust us with your project, and we’ll transform your idea into a powerful&nbsp;
             <b>web application.</b>
           </p>
           <p>
-            <b>Web applications</b> play a vital role as a modern tool&nbsp;
-            <b>for business development.</b> It is our responsibility as a development team to
-            translate the business objectives into functional web applications, utilizing a variety
-            of tools, approaches, and techniques.
+            <b>Web applications</b> are essential tools for modern business growth. Our mission is
+            to translate your business objectives into functional digital solutions using the latest
+            tools, methodologies, and technologies.
           </p>
         </div>
         <ul>

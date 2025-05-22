@@ -29,12 +29,12 @@ export default function Values() {
         <div className='values__container'>
           <div className='values__container__item'>
             <h6>
-              Our Team is Guided <br />
-              <span>By five core values</span>
+              Guided by <br />
+              <span>Five core values</span>
             </h6>
             <p>
-              We believe that these values are instrumental in our success and in realizing
-              ambitious projects. With us, your business will be in capable and skilled hands.
+              Our values drive our success and empower us to bring ambitious projects to life. With
+              InSol Group, your business is in capable and dedicated hands.
             </p>
           </div>
           {data.values.map((el, index) => (
