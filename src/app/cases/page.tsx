@@ -10,33 +10,32 @@ export const metadata: Metadata = {
   description:
     'Explore our portfolio of developed websites and digital platforms for clients from the USA and Europe. We create effective business solutions, including corporate websites, e-commerce platforms, SaaS products, custom web applications, and more.',
   keywords: [
-    'web development portfolio',
-    'digital platform case studies',
-    'website design showcase',
-    'custom web solutions USA',
-    'custom web solutions Europe',
-    'e-commerce website examples',
-    'corporate website design',
-    'SaaS platform development examples',
-    'software development case studies',
-    'tourism and hospitality web development',
-    'healthcare web application portfolio',
-    'education platform development cases',
-    'logistics and transport web solutions',
-    'manufacturing industry web projects',
-    'startup web development examples',
-    'booking platform development portfolio',
-    'platform development services in the USA',
-    'B2B platform development company',
-    'online shop platform development USA',
-    'custom SaaS platform creation',
-    'enterprise platform development costs USA',
-    'how much does a website cost in the USA?',
-    'how to choose the best web development company?',
-    'which platform is best for eCommerce websites?',
-    'how long does it take to build a website?',
-    'how to improve website SEO performance?'
-  ]
+    'web development success stories',
+    'business-driven software case studies',
+    'real-world SaaS development projects',
+    'fintech software transformation case study',
+    'e-commerce software scaling solutions',
+    'logistics automation success cases',
+    'innovative booking platform development',
+    'startup MVP case study',
+    'AI-powered software development success',
+    'custom ERP implementation case study',
+    'high-load web application optimization',
+    'cloud migration project example'
+  ],
+  robots: {
+    index: true,
+    follow: true,
+    nocache: false,
+    googleBot: {
+      index: true,
+      follow: true,
+      noimageindex: false,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1
+    }
+  }
 }
 
 export default function CasesPage() {

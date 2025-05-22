@@ -12,42 +12,32 @@ export const metadata: Metadata = {
   title: 'Your Partner in IT Innovation: Acting as Your Product CTO – [InSol Group]',
   description: `We serve as your product's CTO, delivering custom web and application development to enhance your business productivity in line with the latest IT trends.`,
   keywords: [
-    'custom web development',
-    'bespoke application development',
-    'IT consulting services',
-    'acting CTO services',
-    'technology leadership for businesses',
-    'productivity enhancement through IT',
-    'business process optimization',
+    'experienced IT consulting firm',
+    'CTO-led software development',
+    'custom software strategy planning',
     'digital transformation consulting',
-    'strategic IT partnership',
-    'innovative IT solutions',
-    'custom software solutions',
-    'IT strategy development',
-    'technology trend integration',
-    'business productivity improvement',
-    'tailored IT services',
-    'enterprise application development',
-    'IT project management',
-    'custom IT infrastructure',
-    'business-focused IT solutions',
-    'IT-driven business growth',
-    'technology advisory services',
-    'IT leadership consulting',
-    'custom digital solutions',
-    'business efficiency through technology',
-    'IT innovation for businesses',
-    'client-centric IT development',
-    'technology solutions for business productivity',
-    'custom IT consulting',
-    'IT partnership for business success',
-    'technology-driven business solutions',
-    'was kostet eine webseite in deutschland?',
-    'wie finde ich eine gute webagentur?',
-    'welche plattform für online-shop ist die beste?',
-    'wie lange dauert webentwicklung?',
-    'wie verbessert man seo einer webseite?'
-  ]
+    'technical leadership for web projects',
+    'scalable IT solutions provider',
+    'deep-tech software engineering company',
+    'tech advisory for startups',
+    'software development with business focus',
+    'strategic IT planning for SMEs',
+    'software development team extension',
+    'IT project rescue services'
+  ],
+  robots: {
+    index: true,
+    follow: true,
+    nocache: false,
+    googleBot: {
+      index: true,
+      follow: true,
+      noimageindex: false,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1
+    }
+  }
 }
 
 export default function AboutPage() {
