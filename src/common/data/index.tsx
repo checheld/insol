@@ -121,14 +121,14 @@ const feedback = [
     text: "We've really enjoyed working with InSol Group team. They joined our team and took initiative to understand everything and help lead the development of our project to make it what it is today. Overall, it was a really positive experience and we will consider working together again. Thank you!! :)"
   },
   {
-    quote: 'it was, \nfine',
-    name: 'Ivan Pavlenko, \nCo-Founder at SoKontora',
-    text: 'Lorem ipsum dolor sit amet consectetur, adipisicing elit. Adipisci atque non nostrum tempore expedita nesciunt. Recusandae repellat, quod at doloribus, necessitatibus dolores rerum minima molestiae placeat, deserunt quis error enim?'
+    quote: 'I enjoy working \nwith InSol Group!',
+    name: 'Sven Beerweiler, \nFounder/CEO Sprinter-rentals',
+    text: 'For my business I needed an online shop with inventory management. I have experience in the space so I know the type of software languages i wanted to use. A responsive webapp on AWS with a React front end. From the start Tony and his team helped me with setup process. The team suggested the right road-map and keep delivering what&apos;s agreed upon on time. The webapp is now live and reliably running 24/7. I, my team, and customers love the webapp. We are excited to see new features go live and enjoy working with InSol Group'
   },
   {
-    quote: "Hi, \nI'm Sven!",
-    name: 'Sven Budwizer, \nFounder at Car Rental',
-    text: 'Lorem ipsum dolor sit amet consectetur, adipisicing elit. Laboriosam hic corrupti quasi ipsum suscipit amet ipsam sint, delectus officiis praesentium facilis sunt dignissimos libero quam? Voluptatem molestiae exercitationem quam perferendis?'
+    quote: 'I enjoy working \nwith InSol Group!',
+    name: 'Edward Luna, \nProduct Manager in LMS',
+    text: 'During our cooperation with InSol Group, we have developed a very good opinion about the company. The team pleased with a responsible and thorough approach to work, having established themselves as true professionals in their field. We wish them further growth and success in their work.'
   }
 ]
 
