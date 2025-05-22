@@ -29,15 +29,15 @@ export default function HeaderMenu() {
           <Link href='/' onClick={handleClose}>
             Home
           </Link>
-          <Link href='/about' onClick={handleClose}>
+          {/* <Link href='/about' onClick={handleClose}>
             About
-          </Link>
+          </Link> */}
           <Link href='/services' onClick={handleClose}>
             Services
           </Link>
-          <Link href='/cases' onClick={handleClose}>
+          {/* <Link href='/cases' onClick={handleClose}>
             Cases
-          </Link>
+          </Link> */}
         </div>
         <Icons.FeedbackArrow />
         <div className='menu__main__button'>

@@ -28,7 +28,7 @@ export default function TalkNumbers() {
         <div className='talk-numbers__approach'>
           <div className='talk-numbers__approach__container'>
             <h2>{'why should you \nchoose us?'}</h2>
-            <div>
+            {/* <div>
               <Link href='/about'>
                 <button className='button terracotta'>
                   <span> learn about us</span>
@@ -36,7 +36,7 @@ export default function TalkNumbers() {
                 </button>
               </Link>
               <Download />
-            </div>
+            </div> */}
           </div>
           <div className='talk-numbers__approach__text'>
             <p>
@@ -54,7 +54,7 @@ export default function TalkNumbers() {
               your industry, not just the tools.
             </p>
           </div>
-          <div className='talk-numbers__links'>
+          {/* <div className='talk-numbers__links'>
             <Download />
             <Link href='/about'>
               <button className='button terracotta'>
@@ -62,7 +62,7 @@ export default function TalkNumbers() {
                 <Icons.Arrow />
               </button>
             </Link>
-          </div>
+          </div> */}
         </div>
       </div>
     </section>

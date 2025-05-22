@@ -53,15 +53,15 @@ export default function Header() {
           <Icons.Logo />
         </Link>
         <div className='header__container'>
-          <Link className='header__container link' href='/about'>
+          {/* <Link className='header__container link' href='/about'>
             About
-          </Link>
+          </Link> */}
           <Link className='header__container link' href='/services'>
             Services
           </Link>
-          <Link className='header__container link' href='/cases'>
+          {/* <Link className='header__container link' href='/cases'>
             Cases
-          </Link>
+          </Link> */}
           <Link href='#contact-us'>
             <button className='button transparent' children='Hire InSol Group' />
           </Link>
