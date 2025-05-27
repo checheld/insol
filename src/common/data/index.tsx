@@ -374,39 +374,6 @@ const fullTechnologies = [
   }
 ]
 
-const howWeWork = [
-  {
-    title: 'Audit',
-    description:
-      'We begin with a thorough consultation to understand your business objectives, target audience, and specific requirements for the web platform.'
-  },
-  {
-    title: 'Planning',
-    description:
-      'Our team develops a comprehensive project roadmap with key functionalities, timelines, and budget to ensure a structured and efficient development process.'
-  },
-  {
-    title: 'Design & Development',
-    description:
-      'We transform your vision into reality by designing an intuitive user interface and developing robust functionality tailored to your needs.'
-  },
-  {
-    title: 'Testing',
-    description:
-      'Rigorous testing ensures optimal performance, security, and a seamless user experience across all devices and browsers.'
-  },
-  {
-    title: 'Launch & Support',
-    description:
-      'After successful testing, we deploy your web platform and provide continuous support, ensuring stability and reliability.'
-  },
-  {
-    title: 'Feedback & Improvement',
-    description:
-      'We actively collect and analyze your feedback to refine and enhance the platform, ensuring its continuous growth and alignment with your evolving business needs.'
-  }
-]
-
 const projects = [
   {
     name: 'Car Rental',
@@ -572,7 +539,6 @@ const data = {
   ourWork,
   Industries,
   fullTechnologies,
-  howWeWork,
   projects
 }
 

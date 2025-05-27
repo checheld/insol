@@ -31,8 +31,9 @@ export default function Introducing() {
           <div className='introducing__container__info'>
             <h2>who we are</h2>
             <p>
-              InSol Group, ISG - outsourcing company providing custom development services. InSol
-              Group, ISG - outsourcing company providing custom development services.
+              InSol Group is your strategic partner and technical co-founder, transforming complex
+              tech challenges into clear business solutions through deep product and market
+              understanding.
             </p>
             {/* <div className='introducing__container__info__links'>
               <Link href='/about'>
