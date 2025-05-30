@@ -35,9 +35,9 @@ export default function HeaderMenu() {
           <Link href='/services' onClick={handleClose}>
             Services
           </Link>
-          {/* <Link href='/cases' onClick={handleClose}>
+          <Link href='/cases' onClick={handleClose}>
             Cases
-          </Link> */}
+          </Link>
         </div>
         <Icons.FeedbackArrow />
         <div className='menu__main__button'>

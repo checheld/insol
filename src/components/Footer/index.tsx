@@ -32,9 +32,9 @@ export default function Footer() {
                   <li>
                     <Link href='/services'>Services</Link>
                   </li>
-                  {/* <li>
+                  <li>
                     <Link href='/cases'>Our Cases</Link>
-                  </li> */}
+                  </li>
                   <li>
                     <Link href='#contact-us'>Contacts</Link>
                   </li>

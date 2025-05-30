@@ -70,9 +70,12 @@
   h3
     color: $primary-white
 
-  p
+  p, span
     @extend %body-default
     color: $primary-white
+
+    b
+      @include fontForTitles(--karla-font, 18, 700, 25)
 
 @keyframes expandUp
   from

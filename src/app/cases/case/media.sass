@@ -53,6 +53,14 @@
     &__info__quote
       width: 250px
 
+@container case-page (width < 601px)
+
+  .case__card__problem
+
+    b
+      font-size: 16px
+      line-height: 20px
+
 @container case-page (width < 650px)
 
   .case
@@ -96,6 +104,14 @@
         svg
           margin: 50px 0
 
+  @container case-page (width < 600px)
+
+    .case__offer
+
+      b
+        font-size: 16px
+        line-height: 20px
+
 @container case-page (width < 530px)
 
   .case
@@ -117,7 +133,7 @@
       &__problem > h2
         margin-bottom: 30px
 
-@container case-page (width < 380px)
+@container case-page (width < 415px)
 
   .case
 
@@ -127,9 +143,12 @@
     &__info
       gap: 50px
 
-@container case-page (width < 335px)
+      &__numbers
+        gap: 20px
+
+@container case-page (width < 365px)
 
   .case
 
     &__container
-      padding-top: 700px
+      padding-top: 650px

@@ -13,7 +13,14 @@ import './media.sass'
 export default function CasePage() {
   const params = useSearchParams()
   const index = Number(String(params).slice(0)[0])
-  const project = data.projects[index]
+  const {
+    name,
+    tags,
+    year,
+    type,
+    problem,
+    case: { numbers, offer, quote, author }
+  } = data.projects[index]
 
   return (
     <section className='case'>
@@ -21,10 +28,10 @@ export default function CasePage() {
       <div className='case__card'>
         <div className='case__card__wrapper'>
           <div className='case__card__title'>
-            <h1>{project.name}</h1>
+            <h1>{name}</h1>
             <div className='carousel-card__tags'>
               <div className='carousel-card__tags'>
-                {project.tags.map((tag, index) => (
+                {tags.map((tag, index) => (
                   <span key={index}>{tag}</span>
                 ))}
               </div>
@@ -34,25 +41,32 @@ export default function CasePage() {
             <div className='carousel-card__info__item year'>
               <span className='carousel-card__info__item__title'>Year</span>
               <hr />
-              <span className='carousel-card__info__item__text'>{project.year}</span>
+              <span className='carousel-card__info__item__text'>{year}</span>
             </div>
             <div className='carousel-card__info__item type'>
               <span className='carousel-card__info__item__title'>Project type</span>
               <hr />
-              <span className='carousel-card__info__item__text'>{project.type}</span>
+              <span className='carousel-card__info__item__text'>{type}</span>
             </div>
           </div>
           <div className='case__card__problem'>
             <h2>Request / Problem</h2>
-            <span>{project.problem}</span>
-            <b>{project.problemStrong}</b>
+            <span>
+              {Object.keys(problem).map((el, key) =>
+                el.includes('span') ? (
+                  <span key={key}>{problem[el as keyof typeof problem]}</span>
+                ) : (
+                  <b key={key}>{problem[el as keyof typeof problem]}</b>
+                )
+              )}
+            </span>
           </div>
         </div>
       </div>
       <div className='case__container'>
         <div className='case__info'>
           <div className='case__info__numbers'>
-            {project.case.numbers.map((number, index) => (
+            {numbers.map((number, index) => (
               <div className='case__info__number' key={index}>
                 <div>
                   {number.number}
@@ -61,33 +75,43 @@ export default function CasePage() {
                 <span>{number.text}</span>
               </div>
             ))}
-            <div className='case__info__quote desktop'>
-              <blockquote>{project.case.quote}</blockquote>
-              <p>{project.case.author}</p>
-            </div>
+            {quote && (
+              <div className='case__info__quote desktop'>
+                <blockquote>{quote}</blockquote>
+                <p>{author}</p>
+              </div>
+            )}
           </div>
           <div className='case__info__offer'>
             <h3>Initial offer from our side</h3>
             <hr />
-            <p>{project.case.offer.description}</p>
+            <p>
+              {Object.keys(offer.description).map((el, key) =>
+                el.includes('span') ? (
+                  <span key={key}>{offer.description[el as keyof typeof offer.description]}</span>
+                ) : (
+                  <b key={key}>{offer.description[el as keyof typeof offer.description]}</b>
+                )
+              )}
+            </p>
             <Icons.FeedbackArrow />
             <h3>Technologies</h3>
             <hr />
-            <p>{project.case.offer.technologies}</p>
+            <p>{offer.technologies}</p>
             <Icons.FeedbackArrow />
             <h3>Results</h3>
             <hr />
-            <p>{project.case.offer.results}</p>
-            {project.case.offer.review && (
+            <p>{offer.results}</p>
+            {offer.review && (
               <>
                 <Icons.FeedbackArrow />
                 <h3>Customer’s review</h3>
                 <hr />
                 <div className='case__info__quote mobile'>
-                  <blockquote>{project.case.quote}</blockquote>
+                  <blockquote>{quote}</blockquote>
                 </div>
-                <em>{project.case.offer.review}</em>
-                <p className='case__info__quote__author'>{project.case.author}</p>
+                <em>{offer.review}</em>
+                <p className='case__info__quote__author'>{author}</p>
               </>
             )}
           </div>
