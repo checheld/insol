@@ -12,7 +12,8 @@ import './media.sass'
 
 export default function CasePage() {
   const params = useSearchParams()
-  const index = Number(String(params).slice(0)[0])
+  const identifier = String(params).slice(0, -1)
+  const project = data.projects.find(el => el.identifier === identifier)
   const {
     name,
     tags,
@@ -20,7 +21,7 @@ export default function CasePage() {
     type,
     problem,
     case: { numbers, offer, quote, author }
-  } = data.projects[index]
+  } = project!
 
   return (
     <section className='case'>

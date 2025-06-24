@@ -27,6 +27,7 @@ interface ICase {
 
 export interface IProject {
   name: string
+  identifier: string
   year: string
   type: string
   problem: {

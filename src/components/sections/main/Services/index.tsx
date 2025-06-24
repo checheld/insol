@@ -1,45 +1,20 @@
 'use client'
 
 import { useEffect } from 'react'
+import { openingAnimation } from '@/common/utils/openingAnimation'
 import data from '@/common/data'
 import './styles.sass'
 import './media.sass'
 
-const timing = {
-  duration: 320,
-  iterations: 1
-}
-
 export default function Services() {
   useEffect(() => {
-    const details = document.querySelectorAll('details')
+    const details = document.querySelectorAll('.services__list__element details')
+
     details.forEach(detail => {
-      detail.addEventListener('click', e => {
-        const height = detail.children[1].clientHeight
-        if (detail.hasAttribute('open')) {
-          e.preventDefault() // stop the default behavior, meaning - the hiding
-          detail.children[1].animate(
-            [
-              { opacity: 0.3, transform: 'translateY(0)', height: `${height}px` },
-              { opacity: 0, transform: `translateY(-${height}px)`, height: '0' }
-            ],
-            timing
-          )
-          setTimeout(() => {
-            // only after the animation finishes, close the element
-            detail.removeAttribute('open')
-          }, 300)
-        } else
-          detail.children[1].animate(
-            [
-              { opacity: 0, transform: `translateY(-${height}px)`, height: '0' },
-              { opacity: 1, transform: 'translateY(0)', height: `${height}px` }
-            ],
-            timing
-          )
-      })
+      detail.addEventListener('click', e => openingAnimation(detail, e, 20))
     })
-  })
+  }, [])
+
   return (
     <section className='services'>
       <h2>Our Services</h2>

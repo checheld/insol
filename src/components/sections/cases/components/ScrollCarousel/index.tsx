@@ -90,7 +90,7 @@ export default function ScrollCarousel() {
       <div ref={ref} className='carousel__scroll__cards'>
         {projects.map((el, i) => (
           <div key={i}>
-            <CarouselCard project={el} index={index} isActive={i === index} />
+            <CarouselCard project={el} isActive={i === index} />
           </div>
         ))}
       </div>

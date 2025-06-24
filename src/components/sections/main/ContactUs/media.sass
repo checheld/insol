@@ -40,7 +40,6 @@
         border: 1px solid $secondary-white
 
       details[open]
-        animation: slide .3s ease-in-out
         & > div
           @include flex(flex-start, 25, column, center)
           padding-top: 20px
@@ -111,11 +110,3 @@
         width: 60px
         top: 71px
         left: -17px
-
-@keyframes slide
-  0%
-    opacity: 0
-    transform: translate(0, -10px)
-  100%
-    opacity: 1
-    transform: translate(0, 0)

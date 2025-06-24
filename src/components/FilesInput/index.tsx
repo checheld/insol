@@ -1,29 +1,41 @@
 'use client'
 
 import { ChangeEvent, FC, useEffect, useState } from 'react'
+import { Attachment } from 'resend'
 import './styles.sass'
 
 interface IProps {
-  onFilesSelected: (arg: File[]) => void
+  onFilesSelected: (arg: Attachment[]) => void
 }
 
 const FilesInput: FC<IProps> = ({ onFilesSelected }) => {
-  const [files, setFiles] = useState<File[]>([])
+  const [files, setFiles] = useState<Attachment[]>([])
 
   const handleFileChange = (event: ChangeEvent<HTMLInputElement>) => {
-    console.log(typeof event)
     const selectedFiles = event.target.files
     if (selectedFiles && selectedFiles.length > 0) {
-      const newFiles = Array.from(selectedFiles) as File[]
-      setFiles(prevFiles => [...prevFiles, ...newFiles])
+      Promise.all(
+        Array.from(selectedFiles).map(async file => ({
+          filename: file.name,
+          content: Buffer.from(await file.arrayBuffer()).toString('base64')
+        }))
+      ).then(filesArray => {
+        setFiles(prevFiles => [...prevFiles, ...filesArray])
+      })
     }
   }
   const handleDrop = (event: any) => {
     event.preventDefault()
-    const droppedFiles = event.dataTransfer.files
+    const droppedFiles = event.dataTransfer.files as FileList
     if (droppedFiles.length > 0) {
-      const newFiles = Array.from(droppedFiles) as File[]
-      setFiles(prevFiles => [...prevFiles, ...newFiles])
+      Promise.all(
+        Array.from(droppedFiles).map(async file => ({
+          filename: file.name,
+          content: Buffer.from(await file.arrayBuffer()).toString('base64')
+        }))
+      ).then(filesArray => {
+        setFiles(prevFiles => [...prevFiles, ...filesArray])
+      })
     }
   }
 

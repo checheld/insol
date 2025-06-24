@@ -377,6 +377,7 @@ const fullTechnologies = [
 const projects = [
   {
     name: 'Car rental app',
+    identifier: 'car_rental',
     year: 'since 2022',
     type: 'car rental booking app',
     problem: {
@@ -434,6 +435,7 @@ const projects = [
   },
   {
     name: 'CRM app',
+    identifier: 'crm',
     year: 'since 2021',
     type: 'software application',
     problem: {
@@ -480,6 +482,7 @@ const projects = [
   },
   {
     name: 'Food safety app',
+    identifier: 'food_safety',
     year: 'February 2023 - March 2024',
     type: 'management software',
     problem: {
