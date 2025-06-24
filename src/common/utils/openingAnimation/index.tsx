@@ -1,10 +1,10 @@
 const timing = {
-  duration: 520,
+  duration: 320,
   iterations: 1
 }
 
 const contentTiming = {
-  duration: 520,
+  duration: 320,
   iterations: 1,
   fill: 'both' as FillMode
 }
@@ -22,12 +22,12 @@ export const openingAnimation = (detail: Element, e: Event, margin: number) => {
         [{ height: `${mainHeight}px` }, { height: `${mainHeight - contentHeight - margin}px` }],
         timing
       )
-    }, 500)
+    }, 300)
 
     setTimeout(() => {
       // only after the animation finishes, close the element
       detail.removeAttribute('open')
-    }, 1000)
+    }, 600)
   } else {
     // This component uses on two pages, but removeEventListener works incorrect,
     // so logic is duplicated and animation works wrong
@@ -42,7 +42,7 @@ export const openingAnimation = (detail: Element, e: Event, margin: number) => {
       )
       setTimeout(() => {
         detail.children[1].animate([{ opacity: 0 }, { opacity: 1 }], contentTiming)
-      }, 500)
+      }, 300)
     }
   }
 }
