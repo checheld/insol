@@ -18,20 +18,6 @@
   &__form
     @include flex(flex-start, 30, column, center)
 
-    &__privacy
-      @extend %body-smaller
-      color: $secondary-grey
-
-      a
-        @include fontForTitles(--karla-font, 14, 400, 20)
-        color: $primary-white
-        text-decoration: underline
-        text-decoration-color: rgba(197, 193, 190, 0.5)
-        transition: 0.3s all
-
-        &:hover
-          opacity: 0.8
-
     &__email
       @include fontForTitles(--karla-font, 18, 400, 20)
       color: $primary-white

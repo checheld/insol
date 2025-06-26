@@ -7,6 +7,7 @@ import BudgetSelect from './Budget'
 import MobileSteps from '../../Services/MobileSteps'
 import FilesInput from '@/components/FilesInput'
 import EmailStatusModal from './EmailStatusModal'
+import PrivacyCheckbox from './Privacy'
 import { validateEmail, validateField } from '@/common/utils/validation'
 import sendEmail from '@/common/email/Send'
 import data from '@/common/data'
@@ -16,6 +17,7 @@ interface IErrors {
   name?: string
   email?: string
   aboutProject?: string
+  isChecked?: boolean
 }
 
 export default function ContactUsForm() {
@@ -23,6 +25,7 @@ export default function ContactUsForm() {
   const [email, setEmail] = useState('')
   const [aboutProject, setAboutProject] = useState('')
   const [budget, setBudget] = useState('2 - 10k')
+  const [isChecked, setIsChecked] = useState(false)
   const [files, setFiles] = useState<Attachment[]>([])
   const [errors, setErrors] = useState<IErrors>({})
   const [status, setStatus] = useState<number | null>(null)
@@ -36,9 +39,10 @@ export default function ContactUsForm() {
     setErrors({
       name: nameError,
       email: emailError,
-      aboutProject: aboutProjectError
+      aboutProject: aboutProjectError,
+      isChecked: !isChecked
     })
-    return [name, email, aboutProject].every(el => !!el)
+    return [name, email, aboutProject, isChecked].every(el => !!el)
   }
 
   const handleSubmit = async () => {
@@ -48,6 +52,7 @@ export default function ContactUsForm() {
       setEmail('')
       setAboutProject('')
       setBudget('2 - 10k')
+      setIsChecked(false)
       setFiles([])
       setErrors({})
       setStatus(status)
@@ -93,17 +98,7 @@ export default function ContactUsForm() {
           />
           <FilesInput onFilesSelected={setFiles} />
           <BudgetSelect value={budget} setValue={setBudget} />
-          <span className='contactUs__form__privacy'>
-            We care about your&nbsp;
-            <a href='' target='_blank'>
-              privacy
-            </a>
-            &nbsp;and automatically agree to the following&nbsp;
-            <a href='' target='_blank'>
-              NDA
-            </a>
-            .
-          </span>
+          <PrivacyCheckbox setIsChecked={setIsChecked} isError={errors.isChecked} />
           <MobileSteps />
           <div className='contactUs__form__button'>
             <button className='button terracotta' onClick={handleSubmit}>
