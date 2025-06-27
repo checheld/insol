@@ -30,6 +30,19 @@
 
 @media (max-width: 600px)
 
+  .text-page
+    padding: 120px 20px 30px
+
+    &__container
+
+      p
+        a, b
+          font-size: 16px
+          line-height: 20px
+
+      hr
+        margin: 40px 0 30px
+
   h1
     font-size: 30px
     line-height: 36px
@@ -49,3 +62,18 @@
   h4
     font-size: 16px
     line-height: 18px
+
+@media (max-width: 500px)
+
+  .text-page
+    padding: 80px 20px 10px
+
+@media (max-width: 400px)
+
+  .text-page
+
+    &.big
+      @include bg-image($bp: (top right, center left), $bs: contain, $bi: (url('/images/text-page-circles-1.png'), url('/images/text-page-highlight.png')))
+
+    &.small
+      background-size: contain

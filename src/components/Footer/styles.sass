@@ -16,7 +16,20 @@
     margin-bottom: 70px
 
   &__secInfo
-    @include flex(center, 0, row, space-between)
+    @include flex(center, 20, row, space-between)
+
+    &__links
+      @include flex(center, 20, row, center)
+
+      a
+        @include fontForTitles(--karla-font, 14, 400, 20)
+        color: $primary-white
+        text-decoration: underline
+        text-decoration-color: rgba(197, 193, 190, 0.5)
+        transition: 0.3s all
+
+        &:hover
+          opacity: 0.8
 
     &__socialMedia
       @include flex(center, 20, row, center)

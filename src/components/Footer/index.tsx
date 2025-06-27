@@ -67,6 +67,17 @@ export default function Footer() {
         <hr />
         <div className='footer__secInfo'>
           <span>{`© ${year} InSol Group. All rights reserved.`}</span>
+          <div className='footer__secInfo__links'>
+            <a href='/privacy' target='_blank'>
+              Privacy Policy
+            </a>
+            <a href='/cookies' target='_blank'>
+              Cookies Policy
+            </a>
+            <a href='/terms' target='_blank'>
+              Terms of Use
+            </a>
+          </div>
           <div className='footer__secInfo__socialMedia'>
             {data.socialMedia.map((el, i) => (
               <a href={el.link} target='_blank' key={i}>

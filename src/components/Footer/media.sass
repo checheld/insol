@@ -23,6 +23,11 @@
       br
         display: none
 
+@media (max-width: 1000px)
+
+  .footer__secInfo
+    flex-direction: column-reverse
+
 @media (max-width: 640px)
 
   .footer
@@ -67,9 +72,14 @@
 
   .footer
 
-    &__secInfo__socialMedia
-      gap: 10px
+    &__secInfo
 
-      div
-        width: 45px
-        height: 45px
+      &__links
+        gap: 10px
+
+      &__socialMedia
+        gap: 10px
+
+        div
+          width: 45px
+          height: 45px

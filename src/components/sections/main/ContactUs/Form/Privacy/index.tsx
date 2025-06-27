@@ -22,7 +22,7 @@ const PrivacyCheckbox: FC<IProps> = ({ setIsChecked, isError }) => {
       <input type='checkbox' id='privacy' name='privacy' />
       <label htmlFor='privacy' className={`privacy__label ${isError && 'error'}`}>
         I agree to the&nbsp;
-        <a href='' target='_blank'>
+        <a href='/privacy' target='_blank'>
           Privacy Policy
         </a>
         &nbsp;and consent to having my data processed for the purpose of this inquiry.
