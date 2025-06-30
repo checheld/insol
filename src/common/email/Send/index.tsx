@@ -16,7 +16,7 @@ export default async function sendEmail(
   try {
     const { data } = await resend.emails.send({
       from: 'Acme <onboarding@resend.dev>',
-      to: ['hello@insolgroup.dev'],
+      to: ['chechel.d.s@gmail.com'],
       subject: 'Contact us form',
       react: EmailTemplate({ name, email, aboutProject, budget }),
       attachments: files.map((file: Attachment) => ({
