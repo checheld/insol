@@ -2,6 +2,13 @@
 @use './extends.sass' as *
 @use './variables.sass' as *
 
+@media (max-width: 1200px)
+
+  .text-page
+
+    &.big
+      @include bg-image($bp: (top right, center left), $bs: contain, $bi: (url('/images/text-page-circles-1.png'), url('/images/text-page-highlight.png')))
+
 @media (max-width: 900px)
 
   h1
@@ -71,9 +78,6 @@
 @media (max-width: 400px)
 
   .text-page
-
-    &.big
-      @include bg-image($bp: (top right, center left), $bs: contain, $bi: (url('/images/text-page-circles-1.png'), url('/images/text-page-highlight.png')))
 
     &.small
       background-size: contain

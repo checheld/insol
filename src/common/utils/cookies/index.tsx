@@ -14,9 +14,9 @@ const setCookie = (isAccept: boolean) => {
   else date.setDate(date.getDate() + 1)
 
   const options = {
-    path: 'insolgroup.dev',
     expires: date.toUTCString()
   }
+
   let updatedCookie = encodeURIComponent(name) + '=' + encodeURIComponent(value)
 
   for (const optionKey in options) {
