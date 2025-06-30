@@ -1,0 +1,54 @@
+@use 'src/styles/mixin.sass' as *
+@use 'src/styles/extends.sass' as *
+@use 'src/styles/variables.sass' as *
+
+@media (max-width: 1150px)
+
+  .cookies-modal
+    bottom: 10px
+    animation-name: slideBottomMobile
+
+    &__container
+      width: 95%
+      flex-direction: column
+      align-items: center
+      gap: 20px
+      border-radius: 10px
+
+@media (max-width: 700px)
+
+  .cookies-modal
+
+    p
+      max-width: 320px
+      text-align: center
+
+@media (max-width: 600px)
+
+  .cookies-modal
+
+    a
+      font-size: 14px
+      line-height: 18px
+
+@media (max-width: 360px)
+
+  .cookies-modal
+
+    &__container
+      padding: 20px
+
+    &__buttons
+      width: 100%
+      flex-direction: column
+      gap: 10px
+
+      button
+        width: 100%
+
+@keyframes slideBottomMobile
+  from
+    bottom: -300px
+
+  to
+    bottom: 10px

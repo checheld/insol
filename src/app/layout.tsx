@@ -3,6 +3,7 @@ import localFont from 'next/font/local'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import ScrollToTop from '@/components/ScrollToTop'
+import CookiesModal from '@/components/CookiesModal'
 import '../styles/global.sass'
 import '../styles/media.sass'
 
@@ -31,6 +32,7 @@ export default function RootLayout({
         <Suspense>{children}</Suspense>
         <Footer />
         <ScrollToTop />
+        <CookiesModal />
       </body>
     </html>
   )
