@@ -11,7 +11,7 @@ export default function HeaderMenu() {
     body.style.overflow = 'auto'
     setTimeout(() => {
       menu!.classList.remove('expand', 'close')
-    }, 900)
+    }, 400)
   }
 
   return (

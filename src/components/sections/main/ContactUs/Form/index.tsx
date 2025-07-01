@@ -39,24 +39,25 @@ export default function ContactUsForm() {
     setErrors({
       name: nameError,
       email: emailError,
-      aboutProject: aboutProjectError,
-      isChecked: !isChecked
+      aboutProject: aboutProjectError
     })
-    return [name, email, aboutProject, isChecked].every(el => !!el)
+    return [name, email, aboutProject].every(el => !!el)
   }
 
   const handleSubmit = async () => {
     if (handleValidate()) {
-      const status = await sendEmail(name, email, aboutProject, budget, files)
-      setName('')
-      setEmail('')
-      setAboutProject('')
-      setBudget('2 - 10k')
-      setIsChecked(false)
-      setFiles([])
-      setErrors({})
-      setStatus(status)
-      setTimeout(() => setStatus(null), 6000)
+      if (isChecked) {
+        const status = await sendEmail(name, email, aboutProject, budget, files)
+        setName('')
+        setEmail('')
+        setAboutProject('')
+        setBudget('2 - 10k')
+        setIsChecked(false)
+        setFiles([])
+        setErrors({})
+        setStatus(status)
+        setTimeout(() => setStatus(null), 6000)
+      } else setErrors({ isChecked: true })
     } else container!.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }
 
@@ -96,9 +97,13 @@ export default function ContactUsForm() {
             maxLength={300}
             error={errors.aboutProject}
           />
-          <FilesInput onFilesSelected={setFiles} />
+          <FilesInput isCleared={!files.length} onFilesSelected={setFiles} />
           <BudgetSelect value={budget} setValue={setBudget} />
-          <PrivacyCheckbox setIsChecked={setIsChecked} isError={errors.isChecked} />
+          <PrivacyCheckbox
+            checked={isChecked}
+            setIsChecked={setIsChecked}
+            isError={errors.isChecked}
+          />
           <MobileSteps />
           <div className='contactUs__form__button'>
             <button className='button terracotta' onClick={handleSubmit}>

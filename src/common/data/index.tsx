@@ -123,10 +123,10 @@ const feedback = [
   {
     quote: 'I enjoy working \nwith InSol Group!',
     name: 'Sven Beerweiler, \nFounder/CEO Sprinter-rentals',
-    text: 'For my business I needed an online shop with inventory management. I have experience in the space so I know the type of software languages i wanted to use. A responsive webapp on AWS with a React front end. From the start Tony and his team helped me with setup process. The team suggested the right road-map and keep delivering what&apos;s agreed upon on time. The webapp is now live and reliably running 24/7. I, my team, and customers love the webapp. We are excited to see new features go live and enjoy working with InSol Group'
+    text: "For my business I needed an online shop with inventory management. I have experience in the space so I know the type of software languages i wanted to use. A responsive webapp on AWS with a React front end. From the start Tony and his team helped me with setup process. The team suggested the right road-map and keep delivering what's agreed upon on time. The webapp is now live and reliably running 24/7. I, my team, and customers love the webapp. We are excited to see new features go live and enjoy working with InSol Group"
   },
   {
-    quote: 'I enjoy working \nwith InSol Group!',
+    quote: 'True professionals in their field',
     name: 'Edward Luna, \nProduct Manager in LMS',
     text: 'During our cooperation with InSol Group, we have developed a very good opinion about the company. The team pleased with a responsible and thorough approach to work, having established themselves as true professionals in their field. We wish them further growth and success in their work.'
   }
@@ -425,7 +425,7 @@ const projects = [
         },
         technologies: 'React.js, Node.js, Express.js, MongoDB, AWS (Lambda, S3), Stripe',
         review:
-          '«For my business I needed an online shop with inventory management. I have experience in the space so I know the type of software languages i wanted to use. A responsive webapp on AWS with a React front end. From the start Tony and his team helped me with setup process. The team suggested the right road-map and keep delivering what&apos;s agreed upon on time. The webapp is now live and reliably running 24/7. I, my team, and customers love the webapp. We are excited to see new features go live and enjoy working with InSol Group».',
+          "«For my business I needed an online shop with inventory management. I have experience in the space so I know the type of software languages i wanted to use. A responsive webapp on AWS with a React front end. From the start Tony and his team helped me with setup process. The team suggested the right road-map and keep delivering what's agreed upon on time. The webapp is now live and reliably running 24/7. I, my team, and customers love the webapp. We are excited to see new features go live and enjoy working with InSol Group».",
         results:
           'Over two years of collaboration, we delivered not only a stable MVP but also fully automated key business processes — including user and vehicle registration, time zone–aware scheduling, online booking and payments, and real-time revenue calculations.'
       },

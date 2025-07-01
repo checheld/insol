@@ -1,25 +1,22 @@
-'use client'
-
-import { FC, useEffect } from 'react'
+import { FC } from 'react'
 import './styles.sass'
 
 interface IProps {
+  checked: boolean
   setIsChecked: (arg: boolean) => void
   isError?: boolean
 }
 
-const PrivacyCheckbox: FC<IProps> = ({ setIsChecked, isError }) => {
-  useEffect(() => {
-    const privacy = document.getElementById('privacy') as HTMLInputElement
-    const handleChange = () => setIsChecked(privacy.checked)
-    privacy.addEventListener('change', handleChange)
-
-    return () => privacy.removeEventListener('change', handleChange)
-  }, [])
-
+const PrivacyCheckbox: FC<IProps> = ({ checked, setIsChecked, isError }) => {
   return (
     <div className='privacy'>
-      <input type='checkbox' id='privacy' name='privacy' />
+      <input
+        type='checkbox'
+        id='privacy'
+        name='privacy'
+        checked={checked}
+        onChange={() => setIsChecked(!checked)}
+      />
       <label htmlFor='privacy' className={`privacy__label ${isError && 'error'}`}>
         I agree to the&nbsp;
         <a href='/privacy' target='_blank'>

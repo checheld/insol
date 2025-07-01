@@ -5,10 +5,11 @@ import { Attachment } from 'resend'
 import './styles.sass'
 
 interface IProps {
+  isCleared: boolean
   onFilesSelected: (arg: Attachment[]) => void
 }
 
-const FilesInput: FC<IProps> = ({ onFilesSelected }) => {
+const FilesInput: FC<IProps> = ({ isCleared, onFilesSelected }) => {
   const [files, setFiles] = useState<Attachment[]>([])
 
   const handleFileChange = (event: ChangeEvent<HTMLInputElement>) => {
@@ -46,6 +47,10 @@ const FilesInput: FC<IProps> = ({ onFilesSelected }) => {
   useEffect(() => {
     onFilesSelected(files)
   }, [files, onFilesSelected])
+
+  useEffect(() => {
+    if (isCleared) setFiles([])
+  }, [isCleared])
 
   return (
     <div className='filesInput' onDrop={handleDrop} onDragOver={event => event.preventDefault()}>
