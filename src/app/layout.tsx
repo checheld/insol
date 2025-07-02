@@ -24,8 +24,8 @@ export default function RootLayout({
   return (
     <html lang='en'>
       <head>
-        <link rel='icon' href='%PUBLIC_URL%/images/favicon_black.svg' sizes='32x32' />
-        <link rel='apple-touch-icon' href='%PUBLIC_URL%/images/favicon_black.svg' />
+        <link rel='icon' href='images/favicon_black.svg' sizes='32x32' />
+        <link rel='apple-touch-icon' href='images/favicon_black.svg' />
       </head>
       <body className={`App ${karlaFont.variable} ${fjallaFont.variable}`}>
         <Header />

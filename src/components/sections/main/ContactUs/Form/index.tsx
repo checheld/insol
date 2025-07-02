@@ -5,7 +5,7 @@ import { Attachment } from 'resend'
 import Input from '@/components/Input'
 import BudgetSelect from './Budget'
 import MobileSteps from '../../Services/MobileSteps'
-import FilesInput from '@/components/FilesInput'
+// import FilesInput from '@/components/FilesInput'
 import EmailStatusModal from './EmailStatusModal'
 import PrivacyCheckbox from './Privacy'
 import { validateEmail, validateField } from '@/common/utils/validation'
@@ -26,7 +26,7 @@ export default function ContactUsForm() {
   const [aboutProject, setAboutProject] = useState('')
   const [budget, setBudget] = useState('2 - 10k')
   const [isChecked, setIsChecked] = useState(false)
-  const [files, setFiles] = useState<Attachment[]>([])
+  // const [files, setFiles] = useState<Attachment[]>([])
   const [errors, setErrors] = useState<IErrors>({})
   const [status, setStatus] = useState<number | null>(null)
   const container = document.getElementById('contact-us')
@@ -47,13 +47,14 @@ export default function ContactUsForm() {
   const handleSubmit = async () => {
     if (handleValidate()) {
       if (isChecked) {
-        const status = await sendEmail(name, email, aboutProject, budget, files)
+        // const status = await sendEmail(name, email, aboutProject, budget, files)
+        const status = await sendEmail(name, email, aboutProject, budget)
         setName('')
         setEmail('')
         setAboutProject('')
         setBudget('2 - 10k')
         setIsChecked(false)
-        setFiles([])
+        // setFiles([])
         setErrors({})
         setStatus(status)
         setTimeout(() => setStatus(null), 6000)
@@ -97,7 +98,8 @@ export default function ContactUsForm() {
             maxLength={300}
             error={errors.aboutProject}
           />
-          <FilesInput isCleared={!files.length} onFilesSelected={setFiles} />
+          {/* hidden because files larger than a 1mb are not sent */}
+          {/* <FilesInput isCleared={!files.length} onFilesSelected={setFiles} /> */}
           <BudgetSelect value={budget} setValue={setBudget} />
           <PrivacyCheckbox
             checked={isChecked}

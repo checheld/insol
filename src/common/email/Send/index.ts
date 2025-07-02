@@ -10,16 +10,16 @@ export default async function sendEmail(
   name: string,
   email: string,
   aboutProject: string,
-  budget: string,
-  files: Attachment[]
+  budget: string
+  // files: Attachment[]
 ) {
   try {
     const { data, error } = await resend.emails.send({
       from: 'Acme <onboarding@resend.dev>',
-      to: ['chechel.d.s@gmail.com'],
+      to: ['kosenko.victoriya@gmail.com'],
       subject: 'Contact us form',
-      react: EmailTemplate({ name, email, aboutProject, budget }),
-      attachments: files
+      react: EmailTemplate({ name, email, aboutProject, budget })
+      // attachments: files
     })
 
     if (error) {
