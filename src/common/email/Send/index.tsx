@@ -19,10 +19,11 @@ export default async function sendEmail(
       to: ['chechel.d.s@gmail.com'],
       subject: 'Contact us form',
       react: EmailTemplate({ name, email, aboutProject, budget }),
-      attachments: files.map((file: Attachment) => ({
-        filename: file.filename,
-        content: file.content
-      }))
+      // attachments: files.map((file: Attachment) => ({
+      //   filename: file.filename,
+      //   content: file.content
+      // }))
+      attachments: files
     })
 
     return NextResponse.json(data).status
