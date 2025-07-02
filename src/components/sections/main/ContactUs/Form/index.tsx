@@ -41,7 +41,7 @@ export default function ContactUsForm() {
       email: emailError,
       aboutProject: aboutProjectError
     })
-    return [name, email, aboutProject].every(el => !!el)
+    return [nameError, emailError, aboutProjectError].every(el => !el.length)
   }
 
   const handleSubmit = async () => {

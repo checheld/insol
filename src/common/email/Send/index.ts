@@ -14,13 +14,17 @@ export default async function sendEmail(
   files: Attachment[]
 ) {
   try {
-    const { data } = await resend.emails.send({
+    const { data, error } = await resend.emails.send({
       from: 'Acme <onboarding@resend.dev>',
       to: ['chechel.d.s@gmail.com'],
       subject: 'Contact us form',
       react: EmailTemplate({ name, email, aboutProject, budget }),
       attachments: files
     })
+
+    if (error) {
+      return NextResponse.json(error).status
+    }
 
     return NextResponse.json(data).status
   } catch (error) {

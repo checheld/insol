@@ -18,7 +18,8 @@ const FilesInput: FC<IProps> = ({ isCleared, onFilesSelected }) => {
       Promise.all(
         Array.from(selectedFiles).map(async file => ({
           filename: file.name,
-          content: Buffer.from(await file.arrayBuffer()).toString('base64')
+          content: Buffer.from(await file.arrayBuffer()).toString('base64'),
+          contentType: file.type
         }))
       ).then(filesArray => {
         setFiles(prevFiles => [...prevFiles, ...filesArray])
@@ -32,7 +33,8 @@ const FilesInput: FC<IProps> = ({ isCleared, onFilesSelected }) => {
       Promise.all(
         Array.from(droppedFiles).map(async file => ({
           filename: file.name,
-          content: Buffer.from(await file.arrayBuffer()).toString('base64')
+          content: Buffer.from(await file.arrayBuffer()).toString('base64'),
+          contentType: file.type
         }))
       ).then(filesArray => {
         setFiles(prevFiles => [...prevFiles, ...filesArray])
