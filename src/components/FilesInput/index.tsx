@@ -1,8 +1,9 @@
 'use client'
 
 import { ChangeEvent, FC, useEffect, useState } from 'react'
-import { Attachment } from 'resend'
+
 import './styles.sass'
+import { Attachment } from '@/common/interfaces'
 
 interface IProps {
   isCleared: boolean
@@ -18,7 +19,7 @@ const FilesInput: FC<IProps> = ({ isCleared, onFilesSelected }) => {
       Promise.all(
         Array.from(selectedFiles).map(async file => ({
           filename: file.name,
-          content: Buffer.from(await file.arrayBuffer()).toString('base64'),
+          Base64Content: Buffer.from(await file.arrayBuffer()).toString('base64'),
           contentType: file.type
         }))
       ).then(filesArray => {
@@ -33,7 +34,7 @@ const FilesInput: FC<IProps> = ({ isCleared, onFilesSelected }) => {
       Promise.all(
         Array.from(droppedFiles).map(async file => ({
           filename: file.name,
-          content: Buffer.from(await file.arrayBuffer()).toString('base64'),
+          Base64Content: Buffer.from(await file.arrayBuffer()).toString('base64'),
           contentType: file.type
         }))
       ).then(filesArray => {

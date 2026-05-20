@@ -41,3 +41,9 @@ export interface IProject {
   image: string
   case: ICase
 }
+
+export interface Attachment {
+  ContentType: string
+  Filename: string
+  Base64Content: string
+}

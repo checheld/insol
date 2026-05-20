@@ -1,17 +1,17 @@
 'use client'
 
 import { useState } from 'react'
-import { Attachment } from 'resend'
 import Input from '@/components/Input'
 import BudgetSelect from './Budget'
 import MobileSteps from '../../Services/MobileSteps'
-// import FilesInput from '@/components/FilesInput'
+import FilesInput from '@/components/FilesInput'
 import EmailStatusModal from './EmailStatusModal'
 import PrivacyCheckbox from './Privacy'
 import { validateEmail, validateField } from '@/common/utils/validation'
 import sendEmail from '@/common/email/Send'
 import data from '@/common/data'
 import Icons from '@/common/icons'
+import { Attachment } from '@/common/interfaces'
 
 interface IErrors {
   name?: string
@@ -26,7 +26,7 @@ export default function ContactUsForm() {
   const [aboutProject, setAboutProject] = useState('')
   const [budget, setBudget] = useState('2 - 10k')
   const [isChecked, setIsChecked] = useState(false)
-  // const [files, setFiles] = useState<Attachment[]>([])
+  const [files, setFiles] = useState<Attachment[]>([])
   const [errors, setErrors] = useState<IErrors>({})
   const [status, setStatus] = useState<number | null>(null)
   const container = document.getElementById('contact-us')
@@ -47,8 +47,7 @@ export default function ContactUsForm() {
   const handleSubmit = async () => {
     if (handleValidate()) {
       if (isChecked) {
-        // const status = await sendEmail(name, email, aboutProject, budget, files)
-        const status = await sendEmail(name, email, aboutProject, budget)
+        const status = await sendEmail(name, email, aboutProject, budget, files)
         setName('')
         setEmail('')
         setAboutProject('')
@@ -99,7 +98,7 @@ export default function ContactUsForm() {
             error={errors.aboutProject}
           />
           {/* hidden because files larger than a 1mb are not sent */}
-          {/* <FilesInput isCleared={!files.length} onFilesSelected={setFiles} /> */}
+          <FilesInput isCleared={!files.length} onFilesSelected={setFiles} />
           <BudgetSelect value={budget} setValue={setBudget} />
           <PrivacyCheckbox
             checked={isChecked}
